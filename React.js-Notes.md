@@ -7,6 +7,7 @@
 - From scratch:
    - https://dev.to/siradji/react-without-create-react-app-start-building-your-react-project-like-a-professional-1hih
    - https://medium0.com/swlh/how-to-set-up-a-react-project-from-scratch-78261a9c2bbb
+- *Need update, nowadays we use Vite. RCA is deprecated and no longer maintained
 
 # Deploy
 
