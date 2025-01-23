@@ -1,6 +1,7 @@
 # Development
 * [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
 * [Google Mail Service](https://github.com/atabegruslan/Notes/wiki/Google-Mail-Service)
+* [Comparisons](https://github.com/atabegruslan/Notes/wiki/Comparisons)
 * [PHP](https://github.com/atabegruslan/Notes/wiki/PHP)
 * [Backend JS](https://github.com/atabegruslan/Notes/wiki/Backend-JS)
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
