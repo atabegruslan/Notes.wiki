@@ -71,3 +71,12 @@ Bad way:
 - https://hackernoon.com/async-await-generators-promises-51f1a6ceede2 <sup>Good - first half</sup>
 - https://blog.benestudio.co/async-await-vs-coroutines-vs-promises-eaedee4e0829 <sup>Good</sup>
 - https://www.freecodecamp.org/news/write-modern-asynchronous-javascript-using-promises-generators-and-coroutines-5fa9fe62cf74/ <sup>Recap</sup>
+
+---
+
+# Workers
+
+- https://github.com/atabegruslan/Notes/wiki/Comparisons#workers
+- https://www.youtube.com/watch?v=-JE8P2TiJEg
+- https://docs.deno.com/runtime/manual/runtime/workers#workers
+- https://partytown.builder.io/
