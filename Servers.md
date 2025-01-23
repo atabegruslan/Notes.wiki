@@ -11,3 +11,20 @@ Nginx - Better performance.
 - https://cloudinfrastructureservices.co.uk/haproxy-vs-nginx-whats-the-difference
 
 # HAProxy vs Nginx
+
+
+# How different platforms parse query params
+
+If you have a GET request like `{domain}/path?param1=xxx&param2=yyy&param3=zzz`
+
+| Server | how |
+|---|---|
+| Tomcat/JSP | first |
+| Apache/PHP | last |
+| IIS/ASP | all |
+
+# Server quirks
+
+HTTP is case-sensitive and the local filesystem isn't.  
+Many servers cater for case imperfections.  
+http://stackoverflow.com/questions/6852277/case-sensitive-urls-how-to-make-them-insensitive 
