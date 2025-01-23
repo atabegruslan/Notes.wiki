@@ -18,7 +18,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_u
 #### Autoload
 
 1. https://viblo.asia/p/php-autoloading-psr4-and-composer-V3m5Wy0QZO7
-2. https://github.com/atabegruslan/Notes/blob/main/notes/composer/autoload.pdf
+2. https://github.com/atabegruslan/Notes/blob/main/notes/php/composer/autoload.pdf
 
 ## Debug
 
@@ -136,8 +136,6 @@ fwrite ($pdf, $pdf_decoded);
 	- IANA timezones: https://en.wikipedia.org/wiki/Tz_database
 - https://www.timeanddate.com/time/gmt-utc-time.html
 
-![](https://github.com/user-attachments/assets/3fea843a-8252-4a45-85ac-0356aae0ea05)
-
 ### Functions
 
 - `date()` & other scattered functions:
@@ -152,7 +150,7 @@ fwrite ($pdf, $pdf_decoded);
 
 Example of DateTime usage:
 
-![](/Illustrations/Development/php/datetime_example.PNG)
+![](https://github.com/user-attachments/assets/3fea843a-8252-4a45-85ac-0356aae0ea05)
 
 ### misc others
 
@@ -166,8 +164,8 @@ Example of DateTime usage:
 
 - https://github.com/atabegruslan/Others/blob/master/Security/auth.md
 - https://www.youtube.com/watch?v=7Q17ubqLfaM
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/php/session/session_start.pdf
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/php/session/persistent_cookie.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/php/session/session_start.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/php/session/persistent_cookie.pdf
 - https://github.com/atabegruslan/Trip-Blog-Plain-PHP-MVC#oauth2-theory
 
 ## Concurrency
