@@ -2,6 +2,7 @@
 * [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
 * [Google Mail Service](https://github.com/atabegruslan/Notes/wiki/Google-Mail-Service)
 * [Comparisons](https://github.com/atabegruslan/Notes/wiki/Comparisons)
+* [Backend Knowhows](https://github.com/atabegruslan/Notes/wiki/Backend-Knowhows)
 * [PHP](https://github.com/atabegruslan/Notes/wiki/PHP)
   * [Async PHP](https://github.com/atabegruslan/Notes/wiki/Async-PHP)
 * [Backend JS](https://github.com/atabegruslan/Notes/wiki/Backend-JS)
@@ -17,4 +18,5 @@
 * [Setup WebServer on Home Computer](https://github.com/atabegruslan/Notes/wiki/Setup-WebServer-on-Home-Computer)
 * [Setup webserver from scratch](https://github.com/atabegruslan/Notes/wiki/Setup-webserver-from-scratch)
 * [LAMP WordPress](https://github.com/atabegruslan/Notes/wiki/LAMP-WordPress)
+* [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 # Mobile
