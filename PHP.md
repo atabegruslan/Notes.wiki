@@ -18,7 +18,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_u
 #### Autoload
 
 1. https://viblo.asia/p/php-autoloading-psr4-and-composer-V3m5Wy0QZO7
-2. https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/composer/autoload.pdf
+2. https://github.com/atabegruslan/Notes/blob/main/notes/composer/autoload.pdf
 
 ## Debug
 
