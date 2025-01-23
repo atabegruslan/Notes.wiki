@@ -4,6 +4,7 @@
 * [PHP](https://github.com/atabegruslan/Notes/wiki/PHP)
 * [Backend JS](https://github.com/atabegruslan/Notes/wiki/Backend-JS)
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
+  * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
 # Server
 * [HTTPS](https://github.com/atabegruslan/Notes/wiki/HTTPS)
