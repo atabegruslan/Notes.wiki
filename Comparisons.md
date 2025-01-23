@@ -264,7 +264,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/async.md
 
 ## Thread models
 
-![](/Illustrations/Development/ec/php_thread_model.png)
+![](https://github.com/user-attachments/assets/301ddce3-00ea-4b37-aac9-a23964644740)
 
 - PHP: https://stackoverflow.com/questions/7980111/can-php-serve-multiple-requests-at-the-same-time-or-one-by-one
 - Node: https://www.digitalocean.com/community/tutorials/node-js-architecture-single-threaded-event-loop
