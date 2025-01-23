@@ -71,6 +71,8 @@ var_dump($output);
 file_put_contents("C:/Users/Victor/Desktop/stacktrace" . date("YFd_H-i-s") . rand(1, 99999) . ".md", $output);
 ```
 
+https://github.com/atabegruslan/Notes/tree/main/notes/php/print
+
 ### Force out a Guzzle Request Exception
 
 `throw new \GuzzleHttp\Exception\RequestException('test', new \GuzzleHttp\Psr7\Request('dummy', '', [], null, []));`
