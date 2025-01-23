@@ -1,5 +1,3 @@
-# Caddy 
-
 My working Windows example: https://github.com/Ruslan-Aliyev/Caddy_WP_Windows
 
 ## Docs
