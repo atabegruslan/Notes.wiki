@@ -62,7 +62,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/php_js_knowhows.m
 2. Run in terminal from any directory: `npm install -g bower`
 3. Run in terminal from project directory: `bower install jquery`, `bower list --paths`
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/bower_grunt_cheatsheets.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/js/bower_grunt_cheatsheets.pdf
 
 ## Grunt (automatic task runner)
 
