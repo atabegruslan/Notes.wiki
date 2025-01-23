@@ -10,7 +10,49 @@
 
 # Websockets
 
+- https://www.youtube.com/watch?v=1BfCnjr_Vjg
+
 Some Websocket libraries are built atop those async technologies
+
+## Socket IO
+
+- Build atop Websockets
+- https://socket.io/docs/v4
+- https://socket.io/docs/v4/client-socket-instance
+
+### Check Socket IO with Postman
+
+- https://github.com/atabegruslan/Others/blob/master/Development/socketio_postman.md
+
+### Socket IO with Auth
+
+Backend
+
+```
+const socketIo = require("socket.io")(server);
+socketIo.on("connection", (socket) => {
+    // Here you have 
+    //      socket.handshake.query      POSTMAN params
+    //      socket.handshake.headers    POSTMAN headers
+    //      socket.handshake.auth       Not supported in POSTMAN yet, but can via code. https://stackoverflow.com/a/70975533
+```
+
+Frontend
+
+```
+const socket = io.connect('https://{domain}',{
+    auth: {
+        username, password
+    }
+})
+```
+
+https://viblo.asia/p/authentication-cho-socketio-maGK78n9Zj2
+
+## Socket and log file
+
+- https://segment.com/blog/how-to-make-async-requests-in-php
+	- https://stackoverflow.com/questions/124462/how-to-make-asynchronous-http-requests-in-php/2924987#2924987
 
 ## Plain PHP
 
