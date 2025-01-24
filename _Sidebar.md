@@ -21,6 +21,7 @@
 * [Nginx HTTPS Laravel](https://github.com/atabegruslan/Notes/wiki/Nginx-HTTPS-Laravel)
 * [LAMP WordPress](https://github.com/atabegruslan/Notes/wiki/LAMP-WordPress)
 * [Webserver Docker](https://github.com/atabegruslan/Notes/wiki/Setup-webserver-via-Docker)
+* [Nginx service Node](https://github.com/atabegruslan/Notes/wiki/Nginx-service-Node)
 * [Nginx PM2 Strapi v4](https://github.com/atabegruslan/Notes/wiki/Nginx-PM2-Strapi-v4)
 * [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 * [Windows Cron](https://github.com/atabegruslan/Notes/wiki/Cron-on-Windows)
