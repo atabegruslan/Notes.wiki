@@ -11,6 +11,7 @@
   * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
 # Server
+* [Administrating Linux Server](https://github.com/atabegruslan/Notes/wiki/Administrating-Linux-Server)
 * [HTTPS](https://github.com/atabegruslan/Notes/wiki/HTTPS)
 * [Caddy Windows WordPress](https://github.com/atabegruslan/Notes/wiki/Caddy-Windows-WordPress)
 * [LAMP](https://github.com/atabegruslan/Notes/wiki/LAMP)
