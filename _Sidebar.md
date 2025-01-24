@@ -4,6 +4,7 @@
 * [Backend Knowhows](https://github.com/atabegruslan/Notes/wiki/Backend-Knowhows)
 * [PHP](https://github.com/atabegruslan/Notes/wiki/PHP)
   * [Async PHP](https://github.com/atabegruslan/Notes/wiki/Async-PHP)
+* [Laravel](https://github.com/atabegruslan/Notes/wiki/Laravel)
 * [Backend JS](https://github.com/atabegruslan/Notes/wiki/Backend-JS)
 * [SSE, WebSockets, WebRTC & Web Transport](https://github.com/atabegruslan/Notes/wiki/SSE,-Websocket,-WebRTC-&-Web-Transport)
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
