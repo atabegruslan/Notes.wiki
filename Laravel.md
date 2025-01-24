@@ -559,6 +559,8 @@ Pass the `pagination` object into the view.
 - https://awesomeopensource.com/project/mad-web/laravel-enum
 - https://laravel-news.com/model-casts
 
+![](https://github.com/user-attachments/assets/5c801b84-fa08-4ad4-b72a-3e79b24c7ae8)
+
 # File generating/manipulating libraries
 
 - https://beyondco.de/blog/exporting-laravel-models-to-csv-and-xls
