@@ -21,7 +21,7 @@
 * [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 * [Windows Cron](https://github.com/atabegruslan/Notes/wiki/Cron-on-Windows)
 # Mobile
-* [Mobile Development]()
+* [Mobile Development](https://github.com/atabegruslan/Notes/wiki/Mobile-Development)
   * [HTTP in Android](https://github.com/atabegruslan/Notes/wiki/Android_HTTP)
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
