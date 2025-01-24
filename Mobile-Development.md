@@ -289,3 +289,7 @@ https://youtu.be/O0UwUF2DgQc
 Hardware Accelerated Execution Manager, accelerates emulator. 
 
 https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/haxm.pdf
+
+## Mobile detection from web
+
+- https://gist.github.com/atabegruslan/206f80fb948dedd99d78a5de153fbc3b
