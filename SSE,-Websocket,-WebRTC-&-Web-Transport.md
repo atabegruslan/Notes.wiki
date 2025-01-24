@@ -22,7 +22,9 @@ Some Websocket libraries are built atop those async technologies
 
 ### Check Socket IO with Postman
 
-- https://gist.github.com/atabegruslan/78690f99b0c9994c1938ef9845f1096f
+![](https://github.com/user-attachments/assets/7eb236cd-708f-4158-9bb9-66f4b3788904)
+
+![](https://github.com/user-attachments/assets/199274f3-ef6e-402f-834e-23b86ea49296)
 
 ### Socket IO with Auth
 
