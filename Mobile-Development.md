@@ -293,3 +293,4 @@ https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/haxm.pdf
 ## Mobile detection from web
 
 - https://gist.github.com/atabegruslan/206f80fb948dedd99d78a5de153fbc3b
+- https://github.com/atabegruslan/Notes/blob/main/notes/android/android_detection_in_web.pdf
