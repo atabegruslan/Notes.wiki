@@ -1,5 +1,7 @@
 # Development
 * [Google Mail Service](https://github.com/atabegruslan/Notes/wiki/Google-Mail-Service)
+* [E-Commerce](https://github.com/atabegruslan/Notes/wiki/E%E2%80%90Commerce)
+* [Bagisto (Laravel)](https://github.com/atabegruslan/Notes/wiki/Bagisto)
 * [Comparisons](https://github.com/atabegruslan/Notes/wiki/Comparisons)
 * [Backend Knowhows](https://github.com/atabegruslan/Notes/wiki/Backend-Knowhows)
 * [PHP](https://github.com/atabegruslan/Notes/wiki/PHP)
