@@ -1,5 +1,4 @@
 # Development
-* [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
 * [Google Mail Service](https://github.com/atabegruslan/Notes/wiki/Google-Mail-Service)
 * [Comparisons](https://github.com/atabegruslan/Notes/wiki/Comparisons)
 * [Backend Knowhows](https://github.com/atabegruslan/Notes/wiki/Backend-Knowhows)
@@ -9,11 +8,13 @@
 * [SSE, WebSockets, WebRTC & Web Transport](https://github.com/atabegruslan/Notes/wiki/SSE,-Websocket,-WebRTC-&-Web-Transport)
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
   * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
+* [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
 * [Setup developers Mac computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer)
 * [Setup developers Ubuntu computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer)
 * [Linux knowhows](https://github.com/atabegruslan/Notes/wiki/Linux-knowhows)
 * [Windows incompatibility issues](https://github.com/atabegruslan/Notes/wiki/Windows-incompatibility-issues)
+* [Automation](https://github.com/atabegruslan/Notes/wiki/Automation)
 * [WhatsApp API](https://github.com/atabegruslan/Notes/wiki/WhatsApp-API)
 # Server
 * [Administrating Linux Server](https://github.com/atabegruslan/Notes/wiki/Administrating-Linux-Server)
