@@ -68,6 +68,10 @@
 - Enable USB debugging: Settings, Developer options, turn this on, turn on Stay awake, turn on USB debugging.
 - Connect device: Press Allow on phone. Set to the appropriate USB connect options on phone. Download necessary drivers if needed.
 
+![](https://github.com/user-attachments/assets/f32e6fc7-2078-49c4-ac61-d32f90b528b4)
+
+![](https://github.com/user-attachments/assets/704eb162-6e97-4bd7-b514-7d24765f92d1)
+
 ### Mac
 
 - https://www.samsung.com/vn/apps/smart-switch/
