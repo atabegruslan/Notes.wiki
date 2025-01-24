@@ -10,6 +10,7 @@
   * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
 * [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
+* [Install, Uninstall, Change versions](https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs)
 * [Setup developers Mac computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer)
 * [Setup developers Ubuntu computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer)
 * [Linux knowhows](https://github.com/atabegruslan/Notes/wiki/Linux-knowhows)
