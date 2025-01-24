@@ -68,12 +68,12 @@
 - Enable USB debugging: Settings, Developer options, turn this on, turn on Stay awake, turn on USB debugging.
 - Connect device: Press Allow on phone. Set to the appropriate USB connect options on phone. Download necessary drivers if needed.
 
-# Mac
+### Mac
 
 - https://www.samsung.com/vn/apps/smart-switch/
 - https://www.android.com/filetransfer/
 
-# Windows
+### Windows
 
 If you cant see your phone there or in AndroidStudio's Select Deployment Target window, the most likely cause is the driver. 
 
