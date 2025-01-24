@@ -10,6 +10,7 @@
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
   * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
+* [Setup developers Mac computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer)
 * [Linux knowhows](https://github.com/atabegruslan/Notes/wiki/Linux-knowhows)
 * [Windows incompatibility issues](https://github.com/atabegruslan/Notes/wiki/Windows-incompatibility-issues)
 * [WhatsApp API](https://github.com/atabegruslan/Notes/wiki/WhatsApp-API)
