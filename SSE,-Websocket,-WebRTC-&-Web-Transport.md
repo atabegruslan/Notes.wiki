@@ -164,7 +164,9 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
 #### HTML & JS:
 - Requires:
     - `<script crossorigin src="https://unpkg.com/@daily-co/daily-js"></script>`
-- Simplest HTML example: https://gist.github.com/atabegruslan/05b22b00ac2fc3cb3428fc3549d41b54
+- Examples
+    - HTML/JS prebuild example: https://gist.github.com/atabegruslan/f419e51874fe85096794b15b1b735d7b
+    - HTML/JS example: https://gist.github.com/atabegruslan/05b22b00ac2fc3cb3428fc3549d41b54
 - Documentations: 
     - https://docs.daily.co/reference/daily-js
         - https://docs.daily.co/reference/daily-js/daily-call-client/properties
