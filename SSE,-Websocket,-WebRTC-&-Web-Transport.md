@@ -194,6 +194,7 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
         - https://www.npmjs.com/package/@daily-co/daily-react
         - https://docs.daily.co/reference/daily-react
 - Tutorials:
+    - https://github.com/daily-solutions/daily-react-kitchen-sink
     - https://dev.to/trydaily/build-a-video-chat-app-in-minutes-with-react-and-daily-js-481c
     - https://github.com/kimberleehowley/daily-demos/blob/master/react-demo/src/index.js
     - https://www.daily.co/blog/building-a-custom-video-chat-app-with-react
