@@ -124,7 +124,6 @@ See: https://github.com/Ruslan-Aliyev/WebRTC_Plain_JS
 
 Other helpful tutorials:
 
-- https://www.youtube.com/watch?v=DvlyzDZDEq4
 - https://www.youtube.com/watch?v=WmR9IMUD_CY
     - https://github.com/fireship-io/webrtc-firebase-demo
 - https://www.youtube.com/watch?v=SsN4gl_wV_8&list=PLsOU6EOcj51fvJK7Z5sb5qM57NU8vYhTy
@@ -134,6 +133,9 @@ Other helpful tutorials:
 - Using the `simple-peer` library: 
     - https://www.youtube.com/watch?v=BpN6ZwFjbCY
         - https://github.com/coding-with-chaim/react-video-chat
+- Using the `peerjs` library: 
+    - https://www.youtube.com/watch?v=DvlyzDZDEq4
+        - https://github.com/WebDevSimplified/Zoom-Clone-With-WebRTC
 - Other libraries: https://www.quora.com/Which-is-the-best-WebRTC-JavaScript-library-PeerJS-or-EasyRTC
 
 - WebRTC & React Native: 
@@ -155,8 +157,6 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
     - https://docs.daily.co/guides/products/client-sdk#demo-apps-and-tutorials
     - https://github.com/daily-demos
         - https://docs.daily.co/guides/products/audio-only
-    - https://www.youtube.com/watch?v=EukhMNNosXw
-        - https://github.com/michaelkitas/Dailyco-Video-Chat
 - Support:
     - https://www.daily.co/company/contact/support
 
@@ -175,7 +175,9 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
             - https://docs.daily.co/reference/daily-js/instance-methods/set-local-audio
     - Daily's Prebuild: https://docs.daily.co/guides/products/prebuilt
 - Tutorials:
-    - https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
+    - Good for imitation: https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
+    - Example in NPM: https://www.youtube.com/watch?v=EukhMNNosXw
+        - https://github.com/michaelkitas/Dailyco-Video-Chat
 - Common problems:
     - https://stackoverflow.com/questions/30014090/uncaught-typeerror-cannot-read-property-appendchild-of-null/58824439#58824439
     - https://github.com/daily-co/daily-js/?tab=readme-ov-file#strictmode-false-will-no-longer-allow-multiple-call-instances
