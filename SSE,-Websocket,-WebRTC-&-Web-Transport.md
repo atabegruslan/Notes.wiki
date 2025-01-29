@@ -203,6 +203,7 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
     - `"@daily-co/react-native-webrtc": "118.0.3-daily.2",`  
 - Tutorials:
     - https://github.com/daily-demos/daily-expo-demo    
+    - https://github.com/daily-demos/daily-bots-react-native-demo
 - Common problems:
     - Cant use Expo Go
         - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
