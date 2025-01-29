@@ -162,30 +162,25 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
         - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
         - https://www.daily.co/blog/deploying-webrtc-on-an-expo-react-native-app-2
 
-#### HTML & JS:
+#### Plain JS:
 - Requires:
-    - `<script crossorigin src="https://unpkg.com/@daily-co/daily-js"></script>`
+    - In plain HTML & JS: `<script crossorigin src="https://unpkg.com/@daily-co/daily-js"></script>`
+    - In HTML and NPM: `@daily-co/daily-js`
 - Examples
-    - HTML/JS prebuild example: https://gist.github.com/atabegruslan/f419e51874fe85096794b15b1b735d7b
-    - HTML/JS example: https://gist.github.com/atabegruslan/05b22b00ac2fc3cb3428fc3549d41b54
+    - Daily-Co in HTML & JS: https://gist.github.com/atabegruslan/99768ea0d4ce979716511a33676eb841
+    - Daily-Co in HTML & NPM: https://gist.github.com/atabegruslan/7e4e2a21ea27325e334febf11be4068d
 - Documentations: 
+    - https://www.npmjs.com/package/@daily-co/daily-js/v/0.9.4-beta.1
     - https://docs.daily.co/reference/daily-js
         - https://docs.daily.co/reference/daily-js/daily-call-client/properties
         - https://docs.daily.co/reference/daily-js/instance-methods
             - https://docs.daily.co/reference/daily-js/instance-methods/set-local-audio
+    - Daily's Prebuild: https://docs.daily.co/guides/products/prebuilt
 - Tutorials:
     - https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
-- Common problems:
-    - https://stackoverflow.com/questions/30014090/uncaught-typeerror-cannot-read-property-appendchild-of-null/58824439#58824439
-
-#### NodeJS:
-- Requires:
-    - `@daily-co/daily-js`
-- Documentations:
-    - https://www.npmjs.com/package/@daily-co/daily-js/v/0.9.4-beta.1
-- Tutorials:
     - https://www.daily.co/blog/deploy-a-daily-co-backend-node-js-server-instantly
 - Common problems:
+    - https://stackoverflow.com/questions/30014090/uncaught-typeerror-cannot-read-property-appendchild-of-null/58824439#58824439
     - https://github.com/daily-co/daily-js/?tab=readme-ov-file#strictmode-false-will-no-longer-allow-multiple-call-instances
 
 #### ReactJS
