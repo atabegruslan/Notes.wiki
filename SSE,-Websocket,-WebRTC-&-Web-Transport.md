@@ -120,8 +120,10 @@ Chat normally relies on Websockets
 
 ### Basic WebRTC (intrinsic to every modern web browser)
 
-- https://www.youtube.com/watch?v=g42yNO_dxWQ
-    - https://github.com/robertbunch/webrtc-starter
+See: https://github.com/Ruslan-Aliyev/WebRTC_Plain_JS
+
+Other helpful tutorials:
+
 - https://www.youtube.com/watch?v=DvlyzDZDEq4
 - https://www.youtube.com/watch?v=WmR9IMUD_CY
     - https://github.com/fireship-io/webrtc-firebase-demo
