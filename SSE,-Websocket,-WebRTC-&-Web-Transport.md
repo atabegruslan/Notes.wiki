@@ -157,10 +157,6 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
         - https://github.com/michaelkitas/Dailyco-Video-Chat
 - Support:
     - https://www.daily.co/company/contact/support
-- Common problems:
-    - Cant use Expo Go
-        - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
-        - https://www.daily.co/blog/deploying-webrtc-on-an-expo-react-native-app-2
 
 #### Plain JS:
 - Requires:
@@ -207,6 +203,10 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
     - `"@daily-co/react-native-webrtc": "118.0.3-daily.2",`  
 - Tutorials:
     - https://github.com/daily-demos/daily-expo-demo    
+- Common problems:
+    - Cant use Expo Go
+        - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
+        - https://www.daily.co/blog/deploying-webrtc-on-an-expo-react-native-app-2
 
 #### Non Coding
 - Tutorials:
