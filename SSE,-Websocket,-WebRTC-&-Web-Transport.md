@@ -175,12 +175,15 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
             - https://docs.daily.co/reference/daily-js/instance-methods/set-local-audio
     - Daily's Prebuild: https://docs.daily.co/guides/products/prebuilt
 - Tutorials:
-    - Good for imitation: https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
-    - Example in NPM: https://www.youtube.com/watch?v=EukhMNNosXw
-        - https://github.com/michaelkitas/Dailyco-Video-Chat
+    - https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
 - Common problems:
     - https://stackoverflow.com/questions/30014090/uncaught-typeerror-cannot-read-property-appendchild-of-null/58824439#58824439
     - https://github.com/daily-co/daily-js/?tab=readme-ov-file#strictmode-false-will-no-longer-allow-multiple-call-instances
+
+#### In Node <-> Daily and its API
+- https://www.youtube.com/watch?v=EukhMNNosXw
+    - https://github.com/michaelkitas/Dailyco-Video-Chat
+- https://www.daily.co/blog/deploy-a-daily-co-backend-node-js-server-instantly/
 
 #### ReactJS
 - Requires:
