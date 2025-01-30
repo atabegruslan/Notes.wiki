@@ -143,6 +143,9 @@ Other helpful tutorials:
     - https://github.com/react-native-webrtc/react-native-webrtc
         - https://unpkg.com/browse/@livekit/react-native-webrtc@125.0.4
         - https://unpkg.com/browse/react-native-webrtc@1.69.0
+    - NOTE!: Cant use Expo Go
+        - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
+        - https://www.daily.co/blog/deploying-webrtc-on-an-expo-react-native-app-2
 
 ### Using a WebRTC platform
 
@@ -191,6 +194,9 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
     - `"@daily-co/daily-react": "^0.22.0",`
         - https://www.npmjs.com/package/@daily-co/daily-react
         - https://docs.daily.co/reference/daily-react
+- Examples
+    - Prebuild: https://github.com/Ruslan-Aliyev/Daily_React/blob/master/src/Prebuild.jsx
+    - Non-Prebuild: https://github.com/Ruslan-Aliyev/Daily_React/blob/master/src/App.jsx
 - Tutorials:
     - https://github.com/daily-solutions/daily-react-kitchen-sink
     - https://dev.to/trydaily/build-a-video-chat-app-in-minutes-with-react-and-daily-js-481c
@@ -210,10 +216,8 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
 - Tutorials:
     - https://github.com/daily-demos/daily-expo-demo    
     - https://github.com/daily-demos/daily-bots-react-native-demo
-- Common problems:
-    - Cant use Expo Go
-        - https://stackoverflow.com/questions/78806644/cant-use-webrtc-on-expo-go
-        - https://www.daily.co/blog/deploying-webrtc-on-an-expo-react-native-app-2
+    - https://github.com/daily-demos/react-native-live-streaming
+    - https://github.com/daily-demos/daily-expo-demo
 
 #### Non Coding
 - Tutorials:
