@@ -177,6 +177,8 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
         - https://docs.daily.co/reference/daily-js/instance-methods
             - https://docs.daily.co/reference/daily-js/instance-methods/set-local-audio
     - Daily's Prebuild: https://docs.daily.co/guides/products/prebuilt
+        - So with Prebuild, use `callFrame` https://docs.daily.co/reference/daily-js/factory-methods/create-frame
+        - and with non-Prebuild, it all revolves around `callObject` https://docs.daily.co/reference/daily-js/factory-methods/create-call-object
 - Tutorials:
     - https://github.com/daily-demos/daily-samples-js/tree/main/samples/client-sdk/getting-started-daily-js
 - Common problems:
@@ -203,7 +205,9 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
     - https://github.com/kimberleehowley/daily-demos/blob/master/react-demo/src/index.js
     - https://www.daily.co/blog/building-a-custom-video-chat-app-with-react
 - Common problems:
-    - https://docs.daily.co/reference/daily-react/use-call-frame
+    - `Uncaught Error: Duplicate DailyIframe instances are not allowed`, which is because React renders one of these functions multiple times: `Daily.createCallObject` or `Daily.createFrame`
+        - In React Prebuild, use: https://docs.daily.co/reference/daily-react/use-call-frame
+        - In React non-Prebuild, `<DailyProvider dailyConfig={} startCameraOff=false startMicOff=false />` intrinsically takes care of that. https://docs.daily.co/reference/daily-react/daily-provider (PS: This ONLY works on React, not React Native)
 
 #### React Native
 - Requires:
