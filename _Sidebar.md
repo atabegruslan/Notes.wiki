@@ -42,4 +42,5 @@
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
 # Misc
+* [Web](https://github.com/atabegruslan/Notes/wiki/Web)
 * [Misc](https://github.com/atabegruslan/Notes/wiki/Misc)
