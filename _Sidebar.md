@@ -41,3 +41,5 @@
   * [HTTP in Android](https://github.com/atabegruslan/Notes/wiki/Android_HTTP)
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
+# Misc
+* [Misc](https://github.com/atabegruslan/Notes/wiki/Misc)
