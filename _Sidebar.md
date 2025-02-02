@@ -36,11 +36,18 @@
 * [Nginx PM2 Strapi v4](https://github.com/atabegruslan/Notes/wiki/Nginx-PM2-Strapi-v4)
 * [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 * [Windows Cron](https://github.com/atabegruslan/Notes/wiki/Cron-on-Windows)
+# Storage
+* [Memory](https://github.com/atabegruslan/Notes/wiki/Memory)
+* [Redis on Windows](https://github.com/atabegruslan/Notes/wiki/Redis-on-Windows)
+* [Storage](https://github.com/atabegruslan/Notes/wiki/Storage)
 # Mobile
 * [Mobile Development](https://github.com/atabegruslan/Notes/wiki/Mobile-Development)
   * [HTTP in Android](https://github.com/atabegruslan/Notes/wiki/Android_HTTP)
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
+# Virtual
+* [Laravel Homestead](https://github.com/atabegruslan/Notes/wiki/Laravel-Homestead)
+* [WSL](https://github.com/atabegruslan/Notes/wiki/WSL)
 # Misc
 * [Web](https://github.com/atabegruslan/Notes/wiki/Web)
 * [Misc](https://github.com/atabegruslan/Notes/wiki/Misc)
