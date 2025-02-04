@@ -479,7 +479,7 @@ And don't forget to update:
 - `android/app/build.gradle`'s `versionCode` and `versionName`
   - `versionCode` corresponds to `app.json`'s Android `versionCode`
   - `versionName` corresponds to `app.json`'s `version`
-- `ios/quizlingo/Info.plist`'s `CFBundleVersion` and `CFBundleShortVersionString`:
+- `ios/{appname}/Info.plist`'s `CFBundleVersion` and `CFBundleShortVersionString`:
   - `CFBundleVersion` corresponds to `app.json`'s iOS `buildNumber`
   - `CFBundleShortVersionString` corresponds to `app.json`'s `version`
 
