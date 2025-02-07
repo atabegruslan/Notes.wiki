@@ -201,6 +201,7 @@ This tutorial is for Expo: https://chatgpt.com/share/d1c838b8-2e6e-4f89-92b6-d60
 
 ## Routers and navigators
 
+- Expo-router vs React Navigation: https://www.reddit.com/r/reactnative/comments/14apzyj/comment/jocmfmy/
 - https://expo.github.io/router/docs/migration/react-navigation/params
 - https://www.youtube.com/watch?v=Z20nUdAUGmM
 - https://www.youtube.com/watch?v=AP08wUBhpKM
