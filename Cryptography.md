@@ -18,7 +18,7 @@ HMAC is a type of hashing algorithm that requires a password (ie: a symmetric ke
 
 Encoding:
 - `base64` is an example of encoding
-- https://github.com/atabegruslan/Others/blob/master/Security/encode.md
+- https://github.com/atabegruslan/Notes/wiki/Encoding
 
 Encryption is when the original text can be recovered if you have the key. Some examples:
 - Symmetric
