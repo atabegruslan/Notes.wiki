@@ -32,7 +32,7 @@ https://www.youtube.com/watch?v=iQsKdtjwtYI
 
 https://www.youtube.com/watch?v=niLaNbOsn28
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/ssl_tls_details.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/security/ssl_tls_details.pdf
 
 ## HTTPS
 
@@ -428,7 +428,7 @@ $countries = '["' . $countries . '"]';
 echo $_GET['callback']."(".json_encode($countries).");";
 ```
 
-Full Example: https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/jsonp.md
+Full Example: https://gist.github.com/atabegruslan/b67cb2d871c8efc49b42bc56e40bd4b2
 
 ### Proxy
 
@@ -436,13 +436,13 @@ Full Example: https://github.com/atabegruslan/Others/blob/master/Illustrations/S
 
 #### Public Proxy
 
-- In Nginx: https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/cors_public_proxy.pdf
+- In Nginx: https://github.com/atabegruslan/Notes/blob/main/notes/security/cors_public_proxy.pdf
 - https://httptoolkit.tech/blog/cors-proxies/
 
 #### Own Proxy
 
-- In Nginx: https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/cors_proxy_nginx.pdf
-- In Express/Node: https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/cors_proxy_express.pdf
+- In Nginx: https://github.com/atabegruslan/Notes/blob/main/notes/security/cors_proxy_nginx.pdf
+- In Express/Node: https://github.com/atabegruslan/Notes/blob/main/notes/security/cors_proxy_express.pdf
 
 ### CORS browser plugin
 
