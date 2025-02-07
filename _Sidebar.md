@@ -48,6 +48,7 @@
 # Security
 * [Auth](https://github.com/atabegruslan/Notes/wiki/Auth)
 * [Cryptography](https://github.com/atabegruslan/Notes/wiki/Cryptography)
+* [Encoding](https://github.com/atabegruslan/Notes/wiki/Encoding)
 * [Hacks](https://github.com/atabegruslan/Notes/wiki/Hacks)
 # Virtual
 * [Laravel Homestead](https://github.com/atabegruslan/Notes/wiki/Laravel-Homestead)
