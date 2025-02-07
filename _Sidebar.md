@@ -46,7 +46,7 @@
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
 # Security
-* [Security](https://github.com/atabegruslan/Notes/wiki/Auth)
+* [Auth](https://github.com/atabegruslan/Notes/wiki/Auth)
 * [Cryptography](https://github.com/atabegruslan/Notes/wiki/Cryptography)
 * [Hacks](https://github.com/atabegruslan/Notes/wiki/Hacks)
 # Virtual
