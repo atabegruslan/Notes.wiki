@@ -201,14 +201,13 @@ This tutorial is for Expo: https://chatgpt.com/share/d1c838b8-2e6e-4f89-92b6-d60
 
 ## Routers and navigators
 
-- Expo-router vs React Navigation: https://www.reddit.com/r/reactnative/comments/14apzyj/comment/jocmfmy/
+- Expo-router vs React Navigation: https://www.reddit.com/r/reactnative/comments/14apzyj/comment/jocmfmy
+- https://docs.expo.dev/router/navigating-pages/
 - https://expo.github.io/router/docs/migration/react-navigation/params
 - https://www.youtube.com/watch?v=Z20nUdAUGmM
 - https://www.youtube.com/watch?v=AP08wUBhpKM
 - https://docs.expo.dev/router/advanced/drawer
   - https://www.youtube.com/watch?v=3p9LtOUg5fw
-- https://reactnavigation.org/docs/drawer-based-navigation
-- https://docs.expo.dev/router/advanced/nesting-navigators
 
 How to solve this problem ("`RNCSafeAreaProvider` was not found in the `UIManager` Error") when using Expo Drawer Nav ( https://docs.expo.dev/router/advanced/drawer )
 
@@ -245,6 +244,28 @@ How to solve this problem ("`RNCSafeAreaProvider` was not found in the `UIManage
   "private": true
 }
 ```
+
+- https://reactnavigation.org/docs/drawer-based-navigation
+- https://docs.expo.dev/router/advanced/nesting-navigators
+- https://reactnavigation.org/docs/configuring-links/
+- Navigate and clear history
+  - https://stackoverflow.com/a/68099979
+  - https://stackoverflow.com/a/74625422
+  - https://stackoverflow.com/questions/77982763/how-to-reset-navigation-in-expo-router
+- Back: https://reactnative.dev/docs/backhandler
+  - Or simpler: 
+
+```
+import { useRouter } from 'expo-router';
+const router = useRouter();
+router.back();
+```
+
+## Deep Linking
+
+- https://reactnavigation.org/docs/deep-linking
+- https://docs.expo.dev/linking/into-your-app/
+- https://www.youtube.com/watch?v=odenjd0kGGg
 
 ## Tabs
 
@@ -487,7 +508,6 @@ And don't forget to update:
 ### Others
 
 - https://reactnative.dev/docs/activityindicator
-- https://reactnavigation.org/docs/deep-linking
 
 ### Support
 
