@@ -35,6 +35,7 @@
 * [Nginx PM2 Strapi v4](https://github.com/atabegruslan/Notes/wiki/Nginx-PM2-Strapi-v4)
 * [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 * [Windows Cron](https://github.com/atabegruslan/Notes/wiki/Cron-on-Windows)
+* [Patterns](https://github.com/atabegruslan/Notes/wiki/Patterns)
 # Storage
 * [Memory](https://github.com/atabegruslan/Notes/wiki/Memory)
 * [Redis on Windows](https://github.com/atabegruslan/Notes/wiki/Redis-on-Windows)
