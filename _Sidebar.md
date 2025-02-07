@@ -18,7 +18,6 @@
 * [Setup developers Ubuntu computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer)
 * [Linux knowhows](https://github.com/atabegruslan/Notes/wiki/Linux-knowhows)
 * [Windows incompatibility issues](https://github.com/atabegruslan/Notes/wiki/Windows-incompatibility-issues)
-* [Automation](https://github.com/atabegruslan/Notes/wiki/Automation)
 * [WhatsApp API](https://github.com/atabegruslan/Notes/wiki/WhatsApp-API)
 # Server
 * [Administrating Linux Server](https://github.com/atabegruslan/Notes/wiki/Administrating-Linux-Server)
@@ -48,6 +47,9 @@
 # Virtual
 * [Laravel Homestead](https://github.com/atabegruslan/Notes/wiki/Laravel-Homestead)
 * [WSL](https://github.com/atabegruslan/Notes/wiki/WSL)
+# DevOps
+* [Git](https://github.com/atabegruslan/Notes/wiki/Git)
+* [Automation](https://github.com/atabegruslan/Notes/wiki/Automation)
 # Misc
 * [Web](https://github.com/atabegruslan/Notes/wiki/Web)
 * [Misc](https://github.com/atabegruslan/Notes/wiki/Misc)
