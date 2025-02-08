@@ -17,6 +17,19 @@ Above can also be put into `~/.profile`
 
 See also Linux's: https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_ubuntu_computer.md#linuxs-env-vars
 
+# MAMP with many PHP versions
+
+- https://stackoverflow.com/a/16785309
+- https://gist.github.com/vuthaihoc/7fb6cad80705aa08b2a508c115b9abc6
+- https://gist.github.com/codeadamca/09efb674f54172cbee887f04f700fe7c
+- https://www.youtube.com/watch?v=N8KRaPnz1e8
+- https://jellystyle.com/2012/12/installing-php-extensions-with-mamp
+- https://gist.github.com/ngohuytrieu/5b5c8ba49c78d9247d500db400fd6c7a
+- https://gist.github.com/codeadamca/09efb674f54172cbee887f04f700fe7c?permalink_comment_id=5078538
+- https://medium.com/@vafrcor2009/old-mamp-support-for-php-latest-versions-7-2-x-7-3-x-de64283b6e2d
+- https://www.mamp.info/en/release-notes/mac/
+- https://www.mamp.info/en/downloads/
+
 # Startup
 
 Open System Preferences.  
