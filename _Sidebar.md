@@ -11,7 +11,7 @@
 * [SSE, WebSockets, WebRTC & Web Transport](https://github.com/atabegruslan/Notes/wiki/SSE,-Websocket,-WebRTC-&-Web-Transport)
 * [Frontend JS](https://github.com/atabegruslan/Notes/wiki/Frontend-JS)
 * [Async JS](https://github.com/atabegruslan/Notes/wiki/JS-Async)
-* [React.js](https://github.com/atabegruslan/Notes/wiki/React.js)
+* [React](https://github.com/atabegruslan/Notes/wiki/React)
 * [CSS](https://github.com/atabegruslan/Notes/wiki/CSS)
 * [Install, Uninstall, Change versions](https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs)
 * [Setup developers Mac computer](https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer)
