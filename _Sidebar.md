@@ -58,6 +58,7 @@
 * [Kubernetes](https://github.com/atabegruslan/Notes/wiki/Kubernetes)
 * [Laravel Homestead](https://github.com/atabegruslan/Notes/wiki/Laravel-Homestead)
 * [WSL](https://github.com/atabegruslan/Notes/wiki/WSL)
+* [Terminal into Virtual Machines](https://github.com/atabegruslan/Notes/wiki/Terminal-into-Virtual-Machines)
 # DevOps
 * [Git](https://github.com/atabegruslan/Notes/wiki/Git)
 * [Automation](https://github.com/atabegruslan/Notes/wiki/Automation)
