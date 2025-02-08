@@ -85,7 +85,7 @@ When arrow functions are made in an object, `this` doesn't change, so `this` sta
 
 https://stackoverflow.com/questions/41690124/arrow-functions-return-this-as-the-window-object/41691192#41691192
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/arrow_functions.html
+https://gist.github.com/atabegruslan/791aff5b188859221bd661f45e6ad551
 
 ### PHP
 
@@ -155,7 +155,7 @@ pointer(“param”);
 
 ### PHP
 
-https://github.com/atabegruslan/Others/blob/master/Development/async.md
+https://github.com/atabegruslan/Notes/wiki/Async-PHP
 
 ### C#
 
@@ -163,8 +163,8 @@ https://github.com/atabegruslan/Others/blob/master/Development/async.md
 
 ### JavaScript
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/async/readme.md
-- https://github.com/atabegruslan/Others/blob/master/Development/async.md#workers
+- https://github.com/atabegruslan/Notes/wiki/JS-Async
+- https://github.com/atabegruslan/Notes/wiki/JS-Async#workers
 
 ## Workers
 
@@ -255,7 +255,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/async.md
 
 ## Thread
 
-- Node: https://github.com/atabegruslan/Others/blob/master/Development/comparisons.md#workers
+- Node: https://github.com/atabegruslan/Notes/wiki/Comparisons#workers
 - PHP: 
   - https://www.php.net/manual/en/language.fibers.php
   - https://stackoverflow.com/questions/796217/what-is-the-difference-between-a-thread-and-a-fiber
@@ -339,7 +339,7 @@ https://github.com/atabegruslan/Others/blob/master/Development/async.md
 |  |  | Faster. NoSQL’s simpler denormalized store allows you to retrieve all information about a specific item in a single request. There’s no need for related JOINs or complex SQL queries. |
 | Security | More older and proven technology | https://www.theregister.com/2015/07/21/drongo_mongodbs_spew_600_terabytes_of_unauthenticated_data/ |
 | Query language | SQL: lightweight, declarative | JavaScripty-looking queries with JSON-like arguments |
-| **MySQL/MongoDB** |  | https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/mongo/mongo.md |
+| **MySQL/MongoDB** |  | https://github.com/atabegruslan/Notes/tree/main/notes/storage/mongo |
 |  |  | Can have nested records |
 |  |  | Auto add a `unique_id` value to each document in a collection. You may still want to define indexes, but that can be done later if necessary |
 | Rich Data Model | No | Yes |
