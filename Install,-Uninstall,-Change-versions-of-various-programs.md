@@ -22,6 +22,11 @@ sudo apt-get install php7.0
 sudo apt-get install php7.0-curl
 ```
 
+## PHP
+
+- https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer#mamp-with-many-php-versions
+- https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer#php
+
 ## Node
 
 https://linuxize.com/post/how-to-install-node-js-on-ubuntu-18.04/#install-node-js-from-thenodesource-repository
