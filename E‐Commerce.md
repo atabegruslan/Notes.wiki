@@ -1059,7 +1059,7 @@ Supported on Stripe
 - Stripe & Paypal in Laravel, Omnipay: https://github.com/atabegruslan/laravel-ec
 - Stripe & Paypal in Plain PHP: https://gist.github.com/atabegruslan/1de5d2d7c4d6c1c6681c5e66f5503913
 - Stripe & Paypal in WP, WooCommerce: https://github.com/atabegruslan/WP_WooCommerce/blob/master/setup.md
-- Laravel Bagisto: https://github.com/atabegruslan/Others/blob/master/Illustrations/bagisto.md
+- Laravel Bagisto: https://github.com/atabegruslan/Notes/wiki/Bagisto
 - Magento 2: https://github.com/atabegruslan/Magento
 - OpenCart: https://github.com/Ruslan-Aliyev/OpenCart
 
@@ -1097,7 +1097,7 @@ Supported on Stripe
 	- https://stackoverflow.com/questions/24923469/modeling-product-variants
 	- https://flixtechs.co.zw/posts/laravel-ecommerce-tutorial-part-8-product-variations
 
-![](https://github.com/user-attachments/assets/f15417f9-86c1-4d44-95da-65ada22346fc)
+![](https://github.com/user-attachments/assets/4a35d557-7e8b-4622-9ec8-242ec656cfff)
 
 Algorithm for generating variants (recursion involved):
 
