@@ -98,7 +98,7 @@ Chat normally relies on Websockets
 
 **Ones that don't rely on Websockets**
 
-- PHP, AJAX: https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/another_php_ajax_chat_app_tutorial.txt
+- PHP, AJAX: https://gist.github.com/atabegruslan/0cc6e074dc3f8709e17aa2e63e1520dd
 - RabbitMQ & PHP: https://github.com/Ruslan-Aliyev/chat-php-rabbitmq
 
 ---
