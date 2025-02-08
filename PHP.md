@@ -9,11 +9,11 @@
 
 ### Setup
 
-https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_ubuntu_computer.md#composer
+https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer#composer
 
 ### Usage
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/composer/
+- https://github.com/atabegruslan/Notes/tree/main/notes/php/composer
 
 #### Autoload
 
@@ -164,7 +164,7 @@ Example of DateTime usage:
 
 ## Sessions, Tokens, Auth
 
-- https://github.com/atabegruslan/Others/blob/master/Security/auth.md
+- https://github.com/atabegruslan/Notes/wiki/Auth
 - https://www.youtube.com/watch?v=7Q17ubqLfaM
 - https://github.com/atabegruslan/Notes/blob/main/notes/php/session/session_start.pdf
 - https://github.com/atabegruslan/Notes/blob/main/notes/php/session/persistent_cookie.pdf
@@ -172,7 +172,7 @@ Example of DateTime usage:
 
 ## Concurrency
 
-- In DB: https://github.com/atabegruslan/Others/blob/master/Storage/db.md#concurrency
+- In DB: https://github.com/atabegruslan/Notes/wiki/Database#concurrency
 - In Code
   - Semaphore: http://www.re-cycledair.com/php-dark-arts-semaphores
     - In detail: https://gist.github.com/atabegruslan/f92330d8360e0cbeab3c9c0e82e666b6
