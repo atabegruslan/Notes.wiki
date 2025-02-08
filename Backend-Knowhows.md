@@ -6,7 +6,11 @@ https://stackoverflow.com/questions/611906/http-post-with-url-query-parameters-g
 
 # Detect mobile in web
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/android_detection_in_web.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/android/android_detection_in_web.pdf
+
+## Webpage's QR that redirects to App Store depending on whether phone is Android or iOS
+
+https://gist.github.com/atabegruslan/206f80fb948dedd99d78a5de153fbc3b
 
 # PUT and DELETE
 
