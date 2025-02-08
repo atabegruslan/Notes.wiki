@@ -41,6 +41,7 @@
 * [Memory](https://github.com/atabegruslan/Notes/wiki/Memory)
 * [Redis on Windows](https://github.com/atabegruslan/Notes/wiki/Redis-on-Windows)
 * [Storage](https://github.com/atabegruslan/Notes/wiki/Storage)
+* [Laravel Database](https://github.com/atabegruslan/Notes/wiki/Laravel-Database)
 # Mobile
 * [Mobile Development](https://github.com/atabegruslan/Notes/wiki/Mobile-Development)
   * [HTTP in Android](https://github.com/atabegruslan/Notes/wiki/Android_HTTP)
