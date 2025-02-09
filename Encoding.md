@@ -97,11 +97,11 @@ Unicode Transformation Format (UTF) encoding, & Universal Character Set (UCS) en
 
 ##### In UTF-8
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/encode/utf8_fa/
+https://github.com/atabegruslan/Notes/tree/main/notes/security/encode/utf8_fa
 
 ##### In UTF-16
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/encode/utf16_fa/
+https://github.com/atabegruslan/Notes/tree/main/notes/security/encode/utf16_fa
 
 ```
 javac Converter.java
