@@ -2,7 +2,7 @@
 
 ## Preliminary
 
-If you don't have a real server, you can use VirtualBox: https://github.com/atabegruslan/Others/blob/master/Virtual/terminal_into_virtual.md
+If you don't have a real server, you can use VirtualBox: https://github.com/atabegruslan/Notes/wiki/Terminal-into-Virtual-Machines
 
 --- 
 
