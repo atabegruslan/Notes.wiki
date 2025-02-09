@@ -2,7 +2,9 @@
 
 Not officially public and not free
 
-![](https://raw.githubusercontent.com/atabegruslan/Others/master/Illustrations/Development/whatsapp_api.png)
+![](https://github.com/user-attachments/assets/c2473e82-d7e6-47d5-bee5-d815823c710b)
+
+![](https://github.com/user-attachments/assets/608fc9d3-21e1-43df-9f56-eef06c1b7884)
 
 - https://developers.facebook.com/docs/whatsapp/on-premises/get-started/postman/
   - https://www.postman.com/meta
