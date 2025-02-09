@@ -110,7 +110,7 @@ ${user} sudo service docker restart
 - https://rominirani.com/docker-tutorial-series-a7e6ff90a
 - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 - https://www.youtube.com/watch?v=8gEs_zefNYA
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Virtual/docker/DockerSlides.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/virtual/docker/DockerSlides.pdf
 
 # Official Sites
 
@@ -122,8 +122,8 @@ ${user} sudo service docker restart
 - https://www.linode.com/docs/applications/containers/docker-commands-quick-reference-cheat-sheet
 - https://github.com/wsargent/docker-cheat-sheet#instructions
 - https://kapeli.com/cheat_sheets/Dockerfile.docset/Contents/Resources/Documents/index
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Virtual/docker/docker_cheatsheet_1.pdf
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Virtual/docker/docker_cheatsheet_2.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/virtual/docker/docker_cheatsheet_1.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/virtual/docker/docker_cheatsheet_2.pdf
 
 # Repository
 
