@@ -283,7 +283,7 @@ PS: These need to be put inside `C:\xampp\apache\{any-folder-name}\`
 # By CertBot & `LetsEncrypt`
 
 - https://letsencrypt.org/getting-started
-- Example: https://github.com/atabegruslan/Others/blob/master/Server/nginx_laravel.md#get-ssh-via-letsencrypt
+- Example: https://github.com/atabegruslan/Notes/wiki/Nginx-HTTPS-Laravel#get-https-via-letsencrypt
 
 # By `mkcert`
 
