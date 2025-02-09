@@ -120,7 +120,7 @@ Chat normally relies on Websockets
 
 ### Basic WebRTC (intrinsic to every modern web browser)
 
-[![](http://img.youtube.com/vi/g42yNO_dxWQ/0.jpg)](http://www.youtube.com/watch?v=g42yNO_dxWQ"Best Youtube Tutorial about WebRTC")
+[![](http://img.youtube.com/vi/g42yNO_dxWQ/0.jpg)](http://www.youtube.com/watch?v=g42yNO_dxWQ "Best Youtube Tutorial about WebRTC")
 
 See: https://github.com/Ruslan-Aliyev/WebRTC_Plain_JS
 
