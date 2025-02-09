@@ -535,11 +535,11 @@ D: Dependency injection. Typically example: don't instantiate other classes from
 
 https://www.youtube.com/watch?v=H5--9pMmuK4
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Patterns/DDD.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/patterns/DDD.pdf
 
 ## Push vs Pull
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Patterns/push_pull.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/patterns/push_pull.pdf
 
 ## Repository
 
