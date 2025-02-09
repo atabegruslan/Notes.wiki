@@ -20,7 +20,7 @@ https://docs.github.com/en/repositories/creating-and-managing-repositories/resto
 - https://docs.github.com/en/github/authenticating-to-github/connecting-to-github-with-ssh
 - https://github.blog/2020-12-15-token-authentication-requirements-for-git-operations/
 - https://www.theserverside.com/blog/Coffee-Talk-Java-News-Stories-and-Opinions/Fix-GitHubs-support-for-password-authentication-was-removed-error
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/git/git_ssh_key_renew.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/git/git_ssh_key_renew.pdf
 
 ### Commit with different credentials
 
@@ -172,7 +172,7 @@ Don't rebase any commits that's been pushed to a remote repo
 - Clone all remote branches: `git fetch`, `git branch -a`
 	- You might see a branch that exists remotely but not locally eg "missingBranch", `git checkout origin/missingBranch`, enter detatched HEAD state, `git checkout -b missingBranch origin/missingBranch`
 - Make existing branch track remote branch: `git branch -u origin/remoteTargetBranch`, sync the local branch that u r on to the remoteTargetBranch, then u can use `git pull` or `git push`
-- Pull pull-requests (Github): https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/git/pull_github_pull_requests.pdf
+- Pull pull-requests (Github): https://github.com/atabegruslan/Notes/blob/main/notes/git/pull_github_pull_requests.pdf
 - Give files executable permissions: `git update-index --chmod=+x xxx.sh`
 - Remove files: https://stackoverflow.com/questions/38983153/git-ignore-env-files-not-working
 - Configure display: 
@@ -181,13 +181,13 @@ Don't rebase any commits that's been pushed to a remote repo
 
 - https://www.youtube.com/playlist?list=PLdMKkri2rs0tIcDT0sAY4OYD3xRci8u9p
 - https://www.youtube.com/watch?v=ecK3EnyGD8o
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/git/git.txt
+- https://github.com/atabegruslan/Notes/blob/main/notes/git/git.txt
 
 ## GitBook
 
 ![](https://github.com/user-attachments/assets/5fb9d2ff-ef82-4a49-99a3-7bd96932310e)
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/git/gitbook_win/
+https://github.com/atabegruslan/Notes/tree/main/notes/git/gitbook_win
 
 ## Working with private Git repos may only work with SSH
 
