@@ -15,39 +15,12 @@
 
 # Components, Elements & Instances
 
-- https://medium.com/@fay_jai/react-elements-vs-react-components-vs-component-backing-instances-14d42729f62
-- https://www.freecodecamp.org/news/react-interview-question-what-gets-rendered-in-the-browser-a-component-or-an-element-1b3eac777c85/
-- https://stackoverflow.com/questions/30971395/difference-between-react-component-and-react-element
-- https://medium.com/@tsibo/component-vs-component-instance-vs-react-element-vs-dom-element-8181a06d0592
+Component = Blueprint (like a Class)
+Component-Instance = Occurrence of a Component. Only for Class Components
+React-Element = A plain immutable JS object describing the instance/DOM-Element
 
-![](https://github.com/user-attachments/assets/a4ef5cf6-d05a-4268-98ee-2a8b0284dc44)
-
-![](https://github.com/user-attachments/assets/0e94f83b-518b-4b0c-be6c-b0dfbd75d7f0)
-
-React Element is what component returns; An object (untouchable in mem) that describes the DOM nodes that a component represents. 
-
-Each component instance has to keep references to its DOM node, <br />
-   and to the instances of the children components, <br />
-   and create, update, and destroy them when the time is right.
-
-An element is a plain object describing a component instance or DOM node and its desired properties. <br />
-It contains only information about the:
-- component type (for example, a Button),
-- its properties (for example, its color),
-- and any child elements inside it.
-
-A React element is not an actual instance. <br />
-Rather, it is a way to tell React what you want to see on the screen. <br />
-React Elements are immutable. You cant interact with it.
-
-Elements are just descriptions and not the actual instances. <br />
-They don’t refer to anything on the screen when you create them.
-
-![](https://github.com/user-attachments/assets/3684a1b5-64da-4c63-876f-7e5b32dc93ee)
-
-
-
-[LABEL](https://gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2#file-main-jsx-L6-L22 ':include')
+- https://gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2 (Read!)
+- https://www.freecodecamp.org/news/react-interview-question-what-gets-rendered-in-the-browser-a-component-or-an-element-1b3eac777c85
 
 ## Class vs Functional Components, when to use:
 
