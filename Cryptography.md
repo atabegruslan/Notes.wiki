@@ -117,4 +117,4 @@ SHA & MD5 are hash algorithms.
 Both create secure channels, check message authenticity and build authentication protocols.  
 But only based on some prior knowledge (a public key) and on some trusted 3rd party.  
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Security/symmetric_assymmetric.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/security/symmetric_assymmetric.pdf
