@@ -45,9 +45,7 @@ They don’t refer to anything on the screen when you create them.
 
 ![](https://github.com/user-attachments/assets/3684a1b5-64da-4c63-876f-7e5b32dc93ee)
 
-`gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2#file-main-jsx?lines=L6-L22`
-
-<script src="https://gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2.js"></script>
+https://gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2#file-main-jsx-L6-L22
 
 ## Class vs Functional Components, when to use:
 
