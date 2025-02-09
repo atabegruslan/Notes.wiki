@@ -47,6 +47,11 @@ They don’t refer to anything on the screen when you create them.
 
 `gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2#file-main-jsx?lines=L6-L22`
 
+      <a
+        href="https://gist.github.com/weirdpattern/ce54fdb1e5621b5966e146026995b974#file-syntax-text"
+        >syntax.text</a
+      >
+
 ## Class vs Functional Components, when to use:
 
 - https://www.geeksforgeeks.org/differences-between-functional-components-and-class-components-in-react/
