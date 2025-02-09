@@ -7,7 +7,7 @@
 - From scratch:
    - https://dev.to/siradji/react-without-create-react-app-start-building-your-react-project-like-a-professional-1hih
    - https://medium0.com/swlh/how-to-set-up-a-react-project-from-scratch-78261a9c2bbb
-- *Need update, nowadays we use Vite. RCA is deprecated and no longer maintained
+- *Need update, nowadays we use Vite. RCA is deprecated and no longer maintained. So do `npm create vite@latest`
 
 # Deploy
 
@@ -546,7 +546,7 @@ const ui = (
       - Demo in Vue: https://github.com/atabegruslan/laravel-graphql?tab=readme-ov-file#apollo-in-front
       - Tutorial in React: https://www.youtube.com/playlist?list=PLillGF-RfqbZrjw48EXLdM4dsOhURCLZx
    - RxJS, good tutorial: https://www.youtube.com/watch?v=2LCo926NFLI
-   - ( Concept of push & pull: https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/async/readme.md#idea-of-pull-vs-push )
+   - ( Concept of push & pull: https://github.com/atabegruslan/Notes/wiki/JS-Async#idea-of-pull-vs-push )
 
 ## Redux Middlewares
 
@@ -598,7 +598,7 @@ const ui = (
 
 # Webpack
 
-- https://github.com/atabegruslan/Others/blob/master/Development/php_js_knowhows.md#webpack
+- https://github.com/atabegruslan/Notes/wiki/Backend-JS#webpack
 - https://stackoverflow.com/questions/43002099/rules-vs-loaders-in-webpack-whats-the-difference
 - https://webpack.js.org/configuration/
 
