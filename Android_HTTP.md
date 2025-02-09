@@ -74,7 +74,7 @@ public interface Service {
 
 ### Detailed
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/retrofit_versions.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/android/retrofit_versions.pdf
 
 # Open Android Apps from Web
 
