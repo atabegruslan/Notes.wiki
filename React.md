@@ -18,6 +18,11 @@
 - https://medium.com/@fay_jai/react-elements-vs-react-components-vs-component-backing-instances-14d42729f62
 - https://www.freecodecamp.org/news/react-interview-question-what-gets-rendered-in-the-browser-a-component-or-an-element-1b3eac777c85/
 - https://stackoverflow.com/questions/30971395/difference-between-react-component-and-react-element
+- https://medium.com/@tsibo/component-vs-component-instance-vs-react-element-vs-dom-element-8181a06d0592
+
+![](https://github.com/user-attachments/assets/a4ef5cf6-d05a-4268-98ee-2a8b0284dc44)
+
+![](https://github.com/user-attachments/assets/0e94f83b-518b-4b0c-be6c-b0dfbd75d7f0)
 
 React Element is what component returns; An object (untouchable in mem) that describes the DOM nodes that a component represents. 
 
@@ -39,6 +44,8 @@ Elements are just descriptions and not the actual instances. <br />
 They don’t refer to anything on the screen when you create them.
 
 ![](https://github.com/user-attachments/assets/3684a1b5-64da-4c63-876f-7e5b32dc93ee)
+
+`gist.github.com/atabegruslan/7ce2c8a0593ea34569085486d809c5a2#file-main-jsx?lines=L6-L22`
 
 ## Class vs Functional Components, when to use:
 
