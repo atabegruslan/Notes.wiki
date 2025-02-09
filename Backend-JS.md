@@ -1,5 +1,3 @@
-# JS Knowhows
-
 ## Prototype
 
 - https://www.youtube.com/watch?v=dgpaY5wjJ9w
@@ -132,7 +130,7 @@ https://redd.one/blog/debounce-vs-throttle
 
 ## Differentiate browser refresh, visiting new website, forward, back
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/refresh_navigate_leave.html
+- Refresh, Navigate & Leave: https://gist.github.com/atabegruslan/e3547eeaf0758770ec4540fe303df681
 - https://developer.mozilla.org/en-US/docs/Web/API/PerformanceNavigationTiming/type
 - How to override unload over the years: https://stackoverflow.com/questions/1119289/how-to-show-the-are-you-sure-you-want-to-navigate-away-from-this-page-when-ch/1119324#1119324
 - Detect different domain: https://stackoverflow.com/questions/7162300/how-can-i-detect-when-the-user-is-leaving-my-site-not-just-going-to-a-different/7162766#7162766
@@ -194,7 +192,7 @@ const merge = (target, source) => {
 
 ## Get caret position in text area
 
-https://github.com/atabegruslan/Others/blob/master/Development/js/get_caret_position.html
+https://gist.github.com/atabegruslan/123cbba73cf97c7ce2025bdd1494f20e
 
 ## Weird Parts Explained
 
@@ -238,7 +236,7 @@ A transpiler converts codes that are at similar levels of abstraction. Eg: ES6 c
 
 ## JS Templating
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/js_templating.html
+https://gist.github.com/atabegruslan/39db447e098e3809847498d34a6fa8ee
 
 Not to be confused with Modules: https://www.w3schools.com/js/js_modules.asp
 
@@ -476,7 +474,7 @@ Yarn is faster: https://waverleysoftware.com/blog/yarn-vs-npm
 
 ## Rid diacritics
 
-https://github.com/atabegruslan/Others/blob/master/Security/encode.md#rid-diacritics
+https://github.com/atabegruslan/Notes/wiki/Encoding#rid-diacritics
 
 ## RegEx
 
