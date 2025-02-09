@@ -203,7 +203,7 @@ Best to put the JWT into an HTTP-only cookie or the Authorization header.
 - https://levelup.gitconnected.com/crud-restful-api-with-go-gorm-jwt-postgres-mysql-and-testing-460a85ab7121
 - https://www.youtube.com/watch?v=M4JIvUIE17c
 - JWT decoder: https://jwt.io/
-- Example in Laravel: https://github.com/atabegruslan/Others/blob/master/Development/laravel.md#jwt
+- Example in Laravel: https://github.com/atabegruslan/Notes/wiki/Laravel#jwt
 - https://auth0.com/docs/secure/tokens/json-web-tokens/json-web-token-claims
 - https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts/58344036#58344036
 - Vulnerabilities: https://www.invicti.com/blog/web-security/json-web-token-jwt-attacks-vulnerabilities/
@@ -222,7 +222,7 @@ Can be used against DDoS attacks, because with API Keys, you can set a visit-fre
 
 # SSH
 
-SSH's inner workings: https://github.com/atabegruslan/Others/blob/master/Security/security.md#ssh
+SSH's inner workings: https://github.com/atabegruslan/Notes/wiki/Security#ssh
 
 When SSH-ing into server without password, the server admin need to add your computer's SSH key into the server's `/root/.ssh/authorized_keys`
 
