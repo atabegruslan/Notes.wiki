@@ -1,5 +1,14 @@
 # Git moves and solutions to common issues
 
+## Restore deleted repo
+
+https://docs.github.com/en/repositories/creating-and-managing-repositories/restoring-a-deleted-repository#restoring-a-deleted-repository-that-was-owned-by-a-personal-account
+
+## Embedding various things
+
+- https://stackoverflow.com/questions/11804820/how-can-i-embed-a-youtube-video-on-github-wiki-pages
+- https://www.gatsbyjs.com/plugins/gatsby-remark-embed-gist
+
 ## Multiple GitHub account issues
 
 - By forcing correct credential: `git remote set-url origin "https://USERNAME@github.com/USERNAME/REPO.git"`
