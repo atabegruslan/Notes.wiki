@@ -12,7 +12,7 @@
 
 # Preliminary knowledge
 
-Cryptography: https://github.com/atabegruslan/Others/blob/master/Security/cryptography.md
+Cryptography: https://github.com/atabegruslan/Notes/wiki/Cryptography
 
 # SSL & TLS
 
@@ -42,8 +42,8 @@ https://www.youtube.com/watch?v=j9QmMEWmcfo
 
 ## Having HTTPS on your server
 
-- XAMPP: https://github.com/atabegruslan/Others/blob/master/Development/xampp.md#https-on-local-xampp
-- https://github.com/atabegruslan/Others/blob/master/Server/https.md
+- XAMPP: https://github.com/atabegruslan/Notes/wiki/HTTPS#xampp
+- https://github.com/atabegruslan/Notes/wiki/HTTPS
 - https://en.wikipedia.org/wiki/Public_key_certificate
 - Getting certificate: https://certbot.eff.org/instructions?ws=nginx&os=centosrhel8
 
@@ -95,7 +95,7 @@ https://www.techotopia.com/index.php/Configuring_CentOS_Remote_Access_using_SSH
 
 # Auth and related security issues
 
-Auth techniques: https://github.com/atabegruslan/Others/blob/master/Security/auth.md
+Auth techniques: https://github.com/atabegruslan/Notes/wiki/Auth
 
 Simple common-sense things you can do
 
