@@ -301,7 +301,7 @@ public function findPhpExec()
 }
 ```
 
-See also for plain PHP: https://github.com/atabegruslan/Others/blob/master/Development/php_js_knowhows.md#get-various-info
+See also for plain PHP: https://github.com/atabegruslan/Notes/wiki/PHP#get-various-info
 
 # Facades
 
@@ -606,7 +606,7 @@ An actual working example of Swagger in Laravel: https://github.com/Ruslan-Aliye
 
 ![](https://github.com/user-attachments/assets/cb0f3fa4-af28-4843-b31c-456d65b98a5c)
 
-- https://github.com/atabegruslan/Others/blob/master/Development/php_js_knowhows.md#dates-and-times
+- https://github.com/atabegruslan/Notes/wiki/PHP#dates-and-times
 - https://stackoverflow.com/questions/57761890/laravel-formatting-all-dates-simultaneously
 
 # Validation
@@ -925,7 +925,7 @@ https://stackoverflow.com/questions/56783985/how-to-use-custom-fonts-in-laravels
 
 ## International
 
-https://github.com/atabegruslan/Others/blob/master/Security/encode.md#load-multi-lingual-fonts-for-barryvdhlaravel-dompdf
+https://github.com/atabegruslan/Notes/wiki/Encoding#load-multi-lingual-fonts-for-barryvdhlaravel-dompdf
 
 # Permissions terminology
 
@@ -1035,7 +1035,7 @@ https://laravel.com/docs/11.x/passport#password-grant-tokens
 
 # JWT
 
-- Intro: https://github.com/atabegruslan/Others/blob/master/Security/auth.md#jwt
+- Intro: https://github.com/atabegruslan/Notes/wiki/Auth#jwt
     - https://jwt-auth.readthedocs.io/en/develop/laravel-installation/
 - https://www.youtube.com/watch?v=VtAxYez4ZdQ
 
@@ -1168,7 +1168,7 @@ Schema::create('sessions', function (Blueprint $table) {
 
 # Homestead
 
-https://github.com/atabegruslan/Others/blob/master/Virtual/laravel_homestead.md
+https://github.com/atabegruslan/Notes/wiki/Laravel-Homestead
 
 # Storage of public images
 
@@ -1532,7 +1532,7 @@ Methods:
 
 # HTTPS 
 
-- https://github.com/atabegruslan/Others/blob/master/Server/https.md
+- https://github.com/atabegruslan/Notes/wiki/HTTPS
 - https://dev.to/robertobutti/laravel-artisan-serve-and-https-cb0
 
 # Clear cache
