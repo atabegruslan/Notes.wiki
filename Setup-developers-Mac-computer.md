@@ -15,7 +15,7 @@ export NVM_DIR="$HOME/.nvm"
 
 Above can also be put into `~/.profile`
 
-See also Linux's: https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_ubuntu_computer.md#linuxs-env-vars
+See also Linux's: https://github.com/atabegruslan/Notes/wiki/Setup-developers-Ubuntu-computer#linuxs-env-vars
 
 # MAMP with many PHP versions
 
