@@ -32,7 +32,8 @@ If so, the SQL server will scan instead of seek table using indexes.
 ## Take Advantage of MySQL Full-Text Searches
 
 If you have to use wildcards, utilize full text index instead.  
-https://github.com/atabegruslan/Others/blob/master/Storage/db.md#full-text-vs-metadata-search
+
+https://github.com/atabegruslan/Notes/wiki/Database#full-text-vs-metadata-search
 
 ## IN vs UNION ALL 
 
@@ -65,7 +66,7 @@ What are Common Table Expressions: https://www.sqlservertutorial.net/sql-server-
 	- Numeric:
 		- https://www.w3resource.com/mysql/mysql-data-types.php
 		- https://dev.mysql.com/doc/refman/8.0/en/numeric-type-syntax.html
-		- https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/sql_float_types.PNG
+		- ![](https://github.com/user-attachments/assets/d128d36a-6fb7-40fb-9251-7bbcce75f3e0)
 	- Datetime:
 		- https://stackoverflow.com/questions/409286/should-i-use-the-datetime-or-timestamp-data-type-in-mysql
 		- https://www.eversql.com/mysql-datetime-vs-timestamp-column-types-which-one-i-should-use
@@ -112,7 +113,7 @@ Cache refreshing:
 2. Application polls original data to update cache.
 3. Original DB pushes/notifies cache upon change.
 
-- https://github.com/atabegruslan/Others/tree/master/Illustrations/Storage/cache_refreshing_techniques.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/storage/cache_refreshing_techniques.pdf
 - https://medium.datadriveninvestor.com/cache-refreshing-techniques-446403de1ba2
 
 ## Issue about `UPDATE`
@@ -220,7 +221,7 @@ ORM machine-generates queries, which is never as good as a programmer who knows 
 
 ## Stored procedures and User defined functions
 
-What they are: https://github.com/atabegruslan/Others/blob/master/Storage/db.md#stored-procedures--udfs
+What they are: https://github.com/atabegruslan/Notes/wiki/Database#stored-procedures--udfs
 
 UDFs are further seperated into scalar UDFs and **Table-Valued functions**.
 
@@ -244,7 +245,7 @@ Multi-statement TVFs are more costly than inline TFVs. SQL Server expands inline
 
 ## Don't use triggers
 
-What are triggers: https://github.com/atabegruslan/Others/blob/master/Storage/db.md#triggers 
+What are triggers: https://github.com/atabegruslan/Notes/wiki/Database#triggers
 
 Avoid triggers!
 
@@ -349,7 +350,7 @@ If you can't get better performance by rewriting a query, you can always copy th
 ## Eager vs Lazy load
 
 - The (n + 1) problem: https://stackoverflow.com/questions/97197/what-is-the-n1-selects-problem-in-orm-object-relational-mapping
-- In Laravel: https://github.com/atabegruslan/Others/blob/master/Storage/laravel_db.md#n1-problem
+- In Laravel: https://github.com/atabegruslan/Notes/wiki/Laravel-Database#n1-problem
 - In .NET: https://www.youtube.com/watch?v=j4w-KFoZTtI
 - https://stackoverflow.com/questions/31366236/lazy-loading-vs-eager-loading
 - https://www.imperva.com/learn/performance/lazy-loading/#:~:text=Lazy%20Loading%20vs.,entities%20referenced%20by%20a%20resource.
@@ -488,16 +489,16 @@ catch (PDOException $e)
 ```
 
 - Rollbacks:
-	- https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/rollback_1.pdf
-	- https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/rollback_1a_transaction_log.pdf
-	- https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/rollback_1ai_rollback_segment.pdf
-	- https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/rollback_1b_multiversion_concurrency_control.pdf
+	- https://github.com/atabegruslan/Notes/blob/main/notes/storage/rollback_1.pdf
+	- https://github.com/atabegruslan/Notes/blob/main/notes/storage/rollback_1a_transaction_log.pdf
+	- https://github.com/atabegruslan/Notes/blob/main/notes/storage/rollback_1ai_rollback_segment.pdf
+	- https://github.com/atabegruslan/Notes/blob/main/notes/storage/rollback_1b_multiversion_concurrency_control.pdf
 
 ## Concurrency
 
 Table lock: https://www.mysqltutorial.org/mysql-table-locking/
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/db_concurrency_2pl_or_timestamp.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/storage/db_concurrency_2pl_or_timestamp.pdf
 
 ### Locking
 
@@ -605,7 +606,7 @@ A character set is a set of symbols and encodings. A collation is a set of rules
 
 ## Encoding
 
-https://github.com/atabegruslan/Others/blob/master/Security/encode.md#encodings-commonly-used-in-web-development-db
+https://github.com/atabegruslan/Notes/wiki/Encoding#encodings-commonly-used-in-web-development
 
 ## Import and Export DB via Terminal
 
@@ -616,7 +617,7 @@ https://github.com/atabegruslan/Others/blob/master/Security/encode.md#encodings-
 
 ## Good to know techniques
 
-- https://github.com/atabegruslan/Others/tree/master/Illustrations/Storage/techniques
+- https://github.com/atabegruslan/Notes/tree/main/notes/storage/techniques
 - Find out what happens under the hood: https://dev.mysql.com/blog-archive/mysql-explain-analyze/
 
 Temporarily disable foreign constraints
@@ -675,7 +676,7 @@ https://stackoverflow.com/questions/38112379/disable-postgresql-foreign-key-chec
 - Good Intro: https://www.youtube.com/watch?v=MfF750YVDxM
 - Good Lecture: https://www.youtube.com/playlist?list=PLlgLmuG_KgbasW0lpInSAIxYd2vqAEPit
 - Good Tutorial: https://www.youtube.com/playlist?list=PLkz1SCf5iB4dw3jbRo0SYCk2urRESUA3v
-- Key slides: https://github.com/atabegruslan/Others/blob/master/Illustrations/Storage/hadoop/
+- Key slides: https://github.com/atabegruslan/Notes/tree/main/notes/storage/hadoop
 - https://www.tutorialspoint.com/apache_solr/apache_solr_on_hadoop.htm
 - https://www.tutorialspoint.com/hadoop/hadoop_big_data_solutions.htm
 
