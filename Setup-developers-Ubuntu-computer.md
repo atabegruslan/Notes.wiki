@@ -1,6 +1,6 @@
 ## Setup LAMP and other essentials
 
-https://github.com/atabegruslan/Others/blob/master/Server/setup_webserver_lamp.md
+https://github.com/atabegruslan/Notes/wiki/LAMP
 
 ### Other ways/tutorials for installing LAMP
 
@@ -346,7 +346,7 @@ export PATH=$PATH:/some/addition/bin
 source ~/.profile
 ```
 
-See also Mac's: https://github.com/atabegruslan/Others/blob/master/Development/setup_developer_mac_computer.md#path
+See also Mac's: https://github.com/atabegruslan/Notes/wiki/Setup-developers-Mac-computer#path
 
 ### Ubuntu's 'control panel' 
 
@@ -382,14 +382,14 @@ https://linuxize.com/post/how-to-check-your-ubuntu-version/
 
 #### Version
 
-- LAMP: https://github.com/atabegruslan/Others/blob/master/Server/setup_webserver_lamp.md#switch-php-versions
+- LAMP: https://github.com/atabegruslan/Notes/wiki/LAMP#switch-php-versions
 - XAMPP: https://webhostingmedia.net/update-xampp-php-version-windows
 
 ### Composer
 
 #### Install 
 
-https://github.com/atabegruslan/Others/blob/master/Development/install_uninstall_change_versions.md#composer
+https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs#composer
 
 #### Uninstall 
 
@@ -415,15 +415,15 @@ https://stackoverflow.com/questions/64597051/how-to-downgrade-or-install-a-speci
 
 #### Install 
 
-https://github.com/atabegruslan/Others/blob/master/Development/install_uninstall_change_versions.md#node
+https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs#node
 
 #### Uninstall 
 
-https://github.com/atabegruslan/Others/blob/master/Development/install_uninstall_change_versions.md#uninstall-node
+https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs#uninstall-node
 
 #### Version
 
-https://github.com/atabegruslan/Others/blob/master/Development/install_uninstall_change_versions.md#change-node-versions
+https://github.com/atabegruslan/Notes/wiki/Install,-Uninstall,-Change-versions-of-various-programs#change-node-versions
 
 ### NPM
 
@@ -445,7 +445,7 @@ Mac: https://nektony.com/how-to/uninstall-docker-on-mac
 
 #### Uninstall 
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/complete_uninstall.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/android/complete_uninstall.pdf
 
 ### Python
 
@@ -485,7 +485,7 @@ Mac: Command + Shift + .
 
 #### Apache and PHP log files
 
-- https://github.com/atabegruslan/Others/blob/master/Server/setup_webserver_lamp.md#apache-and-php-log-files
+- https://github.com/atabegruslan/Notes/wiki/LAMP#apache-and-php-log-files
 - https://github.com/Ruslan-Aliyev/Log#php-logs
 
 ### Composer Memory Limit
