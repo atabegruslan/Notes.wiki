@@ -19,6 +19,7 @@
 * [Linux knowhows](https://github.com/atabegruslan/Notes/wiki/Linux-knowhows)
 * [Windows incompatibility issues](https://github.com/atabegruslan/Notes/wiki/Windows-incompatibility-issues)
 * [WhatsApp API](https://github.com/atabegruslan/Notes/wiki/WhatsApp-API)
+* [Patterns](https://github.com/atabegruslan/Notes/wiki/Patterns)
 # Server
 * [Administrating Linux Server](https://github.com/atabegruslan/Notes/wiki/Administrating-Linux-Server)
 * [HTTPS](https://github.com/atabegruslan/Notes/wiki/HTTPS)
@@ -35,7 +36,6 @@
 * [Nginx PM2 Strapi v4](https://github.com/atabegruslan/Notes/wiki/Nginx-PM2-Strapi-v4)
 * [XAMPP](https://github.com/atabegruslan/Notes/wiki/XAMPP-Knowhow)
 * [Windows Cron](https://github.com/atabegruslan/Notes/wiki/Cron-on-Windows)
-* [Patterns](https://github.com/atabegruslan/Notes/wiki/Patterns)
 # Storage
 * [Database](https://github.com/atabegruslan/Notes/wiki/Database)
 * [Memory](https://github.com/atabegruslan/Notes/wiki/Memory)
