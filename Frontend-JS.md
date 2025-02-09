@@ -48,7 +48,7 @@ https://www.youtube.com/watch?v=gKiaLSJW5xI&t=317s
 
 # Node.js & NPM (package manager)
 
-https://github.com/atabegruslan/Others/blob/master/Development/php_js_knowhows.md#nodejs--npm
+https://github.com/atabegruslan/Notes/wiki/Backend-JS#nodejs--npm
 
 # Other frontend tools
 
@@ -149,18 +149,18 @@ https://github.com/Ruslan-Aliyev/compass_sprites
 
 ## Jade/Pug
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/templating/jade
+- https://github.com/atabegruslan/Notes/tree/main/notes/templating/jade
 - https://github.com/Ruslan-Aliyev/ExpressJS-Google-SignIn/tree/master/views
 
 ## Smarty
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/templating/smarty/smarty.md
+- https://github.com/atabegruslan/Notes/tree/main/notes/templating/smarty
 
 # Web worker
 
 - https://blog.logrocket.com/web-workers-react-typescript
 - EG: https://github.com/atabegruslan/Laravel_CRUD_API#3rd-party-notifications---webpush
-- All types of workers: https://github.com/atabegruslan/Others/blob/master/Development/comparisons.md#workers
+- All types of workers: https://github.com/atabegruslan/Notes/wiki/Comparisons#workers
 
 # Performance
 
