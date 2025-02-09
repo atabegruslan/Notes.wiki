@@ -26,14 +26,14 @@
 |  | [HotSpot](https://github.com/Ruslan-Aliyev/Java_Android_HotSpot)  |   |   |   |
 |  | [InApp Purchase](https://github.com/Ruslan-Aliyev/Java_Android_InAppPurchase)  |   |   |   |
 |  | Pay |   |   |   |
-|  | [PlayStore](https://github.com/atabegruslan/Others/tree/master/Illustrations/Mobile/PlayStore/) |   |   |   |
+|  | [PlayStore](https://github.com/atabegruslan/Notes/tree/main/notes/android/PlayStore) |   |   |   |
 |  | [Google Analytics](https://github.com/Ruslan-Aliyev/Java_Android_GoogleAnalytics)  |   |   |   |
 | **Dependency Injection** |   |   |   |   |
 | Dagger | [Simplest Demo](https://github.com/Ruslan-Aliyev/Java_Android_Dagger) | [Simplest Demo](https://github.com/Ruslan-Aliyev/Kotlin_Android_Dagger) |   |   |
-| **Thread** [Options](https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/thread_options.pdf) |   |   |   |   |
+| **Thread** [Options](https://github.com/atabegruslan/Notes/blob/main/notes/android/thread_options.pdf) |   |   |   |   |
 | AsyncTask <sup>Bad</sup> | [AsyncTask](https://github.com/Ruslan-Aliyev/Java_Android_AsyncTask)  |   |   |   |
 | Executor |   |   |   |   |
-| ReactiveX, [Illustration](https://github.com/atabegruslan/Others/blob/master/Illustrations/Development/js/async/readme.md#idea-of-pull-vs-push) | [RxJava](https://github.com/Ruslan-Aliyev/Java_Android_RxJava/tree/6ce84ee460f5753928ea8471ffa46ce49da09ab3/app/src/main/java/com/example/rxjava) , [RxJava Retrofit](https://github.com/Ruslan-Aliyev/Java_Android_RxJava/commit/308e82f38d9af972369c1ff8babc934302c98359) |   |   |   |
+| ReactiveX, [Illustration](https://github.com/atabegruslan/Notes/wiki/JS-Async#idea-of-pull-vs-push) | [RxJava](https://github.com/Ruslan-Aliyev/Java_Android_RxJava/tree/6ce84ee460f5753928ea8471ffa46ce49da09ab3/app/src/main/java/com/example/rxjava) , [RxJava Retrofit](https://github.com/Ruslan-Aliyev/Java_Android_RxJava/commit/308e82f38d9af972369c1ff8babc934302c98359) |   |   |   |
 | Coroutine | X | [Coroutine](https://github.com/Ruslan-Aliyev/Kotlin_Android_CoRoutine) |   |   |
 | **JetPack** [AndroidX Tutorial](https://www.youtube.com/playlist?list=PLzGBC2BGvh9LSoXHKP_twsl2h3SlWuUcJ) , [JetPack Tutorial](https://www.youtube.com/playlist?list=PLlxmoA0rQ-LyVuVR1LFvpR1K8A0HsIBYx) |   |   |   |   |
 | LifeCycle |   |   |   |   |
@@ -60,7 +60,7 @@
 
 ## Install & Delete Android Studio: 
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/complete_uninstall.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/android/complete_uninstall.pdf
 
 ## USB Debug: 
 
@@ -112,7 +112,7 @@ https://stackoverflow.com/questions/51280090/what-is-androidx
 
 ## Storage Options:
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/storage_options.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/android/storage_options.pdf
 - eg: Write to SD Card folder:
 ```java
 File sdCard = Environment.getExternalStorageDirectory();
@@ -121,7 +121,7 @@ dir.mkdirs();
 File file = new File(dir, "filename");
 FileOutputStream f = new FileOutputStream(file);
 ```
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/storage_external.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/android/storage_external.pdf
 
 ![](https://github.com/user-attachments/assets/084ec1d1-43e8-44fa-9f13-f1ce76b8ea98)
 
@@ -158,7 +158,7 @@ Android's DexCode is like Java ByteCode
 
 ## Gradle stuff:
 
-- https://github.com/atabegruslan/Others/tree/master/Illustrations/Mobile/Gradle 
+https://github.com/atabegruslan/Notes/tree/main/notes/android/Gradle
 
 ## Build variants:
 
@@ -206,11 +206,12 @@ https://stackoverflow.com/questions/6578051/what-is-an-intent-in-android/1
 - Pending intent - Component into another app. The other app can exec it in the future, even if the calling component is gone. The other app exec it with the same permissions.
 
 IntentService - related to Service on a different thread.   
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/intent_service.pdf
+
+https://github.com/atabegruslan/Notes/blob/main/notes/android/intent_service.pdf
 
 ## Context:
 
-- https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/context.pdf
+- https://github.com/atabegruslan/Notes/blob/main/notes/android/context.pdf
 - https://medium.com/susheel-karam/different-ways-to-get-context-in-android-8018d9663292
 
 ## Lifecycle:
@@ -288,7 +289,7 @@ https://youtu.be/O0UwUF2DgQc
 
 Hardware Accelerated Execution Manager, accelerates emulator. 
 
-https://github.com/atabegruslan/Others/blob/master/Illustrations/Mobile/haxm.pdf
+https://github.com/atabegruslan/Notes/blob/main/notes/android/haxm.pdf
 
 ## Mobile detection from web
 
