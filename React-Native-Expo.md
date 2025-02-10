@@ -263,6 +263,7 @@ router.back();
 
 ## Deep Linking
 
+- Example: https://github.com/Ruslan-Aliyev/DeepLinking_ReactNative
 - https://reactnavigation.org/docs/deep-linking
 - https://docs.expo.dev/linking/into-your-app/
 - https://www.youtube.com/watch?v=odenjd0kGGg
