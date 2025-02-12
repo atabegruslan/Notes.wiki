@@ -54,3 +54,12 @@ scp -P 2222 local_file user@remote_host:remote_file
 - bad request
 - load balance
 - async
+
+# Find out server OS remotely
+
+![](https://github.com/user-attachments/assets/b8050a8e-4908-4c75-a56b-08bce489e2a1)
+
+# Find out which server software the server is using remotely
+
+See Developer console > Network Tab > Response Header: Server
+
