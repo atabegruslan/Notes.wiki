@@ -64,6 +64,11 @@ mysql> CREATE USER 'sammy'@'localhost' IDENTIFIED BY 'password';
 mysql> GRANT ALL PRIVILEGES ON *.* TO 'sammy'@'localhost' WITH GRANT OPTION;
 ```
 
+Or, more fully:
+```
+CREATE USER 'sammy'@'localhost' IDENTIFIED WITH caching_sha2_password BY '***';GRANT ALL PRIVILEGES ON . TO 'sammy'@'localhost' WITH GRANT OPTION;ALTER USER 'sammy'@'localhost' REQUIRE NONE WITH MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0;CREATE DATABASE IF NOT EXISTS `sammy`;GRANT ALL PRIVILEGES ON `sammy`. TO 'sammy'@'localhost';GRANT ALL PRIVILEGES ON `sammy\_%`. TO 'sammy'@'localhost';
+```
+
 ##### 'Cheap' way (Don't use this way when setting up actual server)
 
 2. Download the `.zip` from https://www.phpmyadmin.net/downloads/  
