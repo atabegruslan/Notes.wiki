@@ -223,7 +223,8 @@ Comparing pure WebRTC to a WebRTC platform: https://www.videosdk.live/webrtc-vs-
         - https://docs.daily.co/reference/rn-daily-js/daily-call-client/properties
     - `"@daily-co/react-native-webrtc": "118.0.3-daily.2",` 
 - Examples:
-    - (todo)
+    - https://github.com/Ruslan-Aliyev/Daily_React_Native
+    - https://github.com/Ruslan-Aliyev/Daily_React_Native-Provider_Pattern
 - Good Demo:
     - https://github.com/daily-co/react-native-daily-js-playground 
 - Tutorials:
