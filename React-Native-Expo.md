@@ -516,9 +516,9 @@ And don't forget to update:
 
 Google Play Developer support 
 
-https://support.google.com/googleplay/android-developer/gethelp?visit_id=638130374458737855-1460335542&rd=1&sjid=5078581807697071668-AP# 
-
-googleplay-developer-support@google.com  
+- https://support.google.com/googleplay/android-developer/gethelp?visit_id=638130374458737855-1460335542&rd=1&sjid=5078581807697071668-AP# 
+- https://support.google.com/googleplay/android-developer/gethelp
+- googleplay-developer-support@google.com  
 
 Apple   
 
