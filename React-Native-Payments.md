@@ -29,13 +29,13 @@ You can actually try it in action without setting up payments in your own AppSto
 See: https://medium.com/dooboolab/react-native-in-app-purchase-121622d26b67   
 PS: Here, no need to add the Payment capability via xCode. Apparently the makers of this already did.  
 
-On real iPhone:   
+To test it on real iPhone:   
 
 https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#with-real-iphones
 
-On Simulator:   
+To test it on iOS Simulator:   
 
-Open react-native-iap-main > IapExample > ios in xCode. 
+Open `react-native-iap-main > IapExample > ios` in xCode. 
 
 Then refer to this: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#with-simulator
    
@@ -49,7 +49,7 @@ The run it from xCode (Do NOT run via the React Native script `yarn ios`)
 
 ![](https://github.com/user-attachments/assets/a15b4ba9-4460-40e8-8040-c9081276048b)
 
-To test it in Android: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#android
+To test it on Android: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#android
 
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
