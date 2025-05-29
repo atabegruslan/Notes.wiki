@@ -59,6 +59,7 @@ https://www.youtube.com/watch?v=L7TSyoTP2gg
 
 # With RevenueCat
 
+- https://www.youtube.com/watch?v=QxHeZiW4KCA
 - https://www.youtube.com/live/bE6eyZcU89U
 - https://www.youtube.com/watch?v=IbviHzKHDXY
 - https://www.youtube.com/watch?v=UErKquhKUVA
