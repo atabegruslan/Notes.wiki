@@ -10,6 +10,8 @@ It support both IAP and Subscriptions. It supports both iOS and Android.
 
 In it, there is already an example demo app: https://github.com/hyochan/react-native-iap/blob/main/IapExample/README.md
 
+An independent good video tutorial for using this: https://www.youtube.com/watch?v=kOWdwnHf4xY
+
 ```
 git clone git@github.com:hyochan/react-native-iap.git
 cd react-native-iap-main/IapExample
@@ -77,11 +79,22 @@ However, as of now, if you run `yarn android:play`, you will notice that it won'
 
 ## Testing without real money (ie: with dummy tester)
 
+### Android
+
+This tutorial should cover it all: https://www.youtube.com/watch?v=u5p1P0gCmJo   
+In short, create some Licensed Testers in Google Play Console, verify those emails, then use those accounts in Google Play Store.
+
+![](https://github.com/user-attachments/assets/678d4d11-6c36-4645-8148-e517ffe6d15f)
+
+### iOS
+
+![](https://github.com/user-attachments/assets/98627822-68d8-41fd-88ce-52990b1751ec)
+
 ## Testing long period subscriptions
 
 ### Android
 
-![](https://github.com/user-attachments/assets/6eadd2f0-f81e-42c5-bf3e-01e4b41fc596)
+![](https://github.com/user-attachments/assets/151965db-3895-44da-988e-48b7971f2fab)
 
 ### iOS
 
@@ -109,3 +122,5 @@ https://appstoreconnect.apple.com > "Agreements, Tax & Banking"
 More info: https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments   
 
 ## Cancellation
+
+![](https://github.com/user-attachments/assets/7465dbfa-db43-40cb-b2ab-d15bdf9b9297)
