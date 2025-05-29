@@ -31,13 +31,13 @@ PS: Here, no need to add the Payment capability via xCode. Apparently the makers
 
 On real iPhone:   
 
-
+https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#with-real-iphones
 
 On Simulator:   
 
-So in short: Open react-native-iap-main > IapExample > ios in xCode. 
+Open react-native-iap-main > IapExample > ios in xCode. 
 
-
+Then refer to this: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#with-simulator
    
 PS: If the IapExample uses product ID of com.cooni.point1000, then create the same product ID here.    
 
