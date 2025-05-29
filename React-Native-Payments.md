@@ -1,6 +1,8 @@
 # Plain basic method (without RevenueCat)
 
-Use this: https://github.com/hyochan/react-native-iap
+## Start with testing (with a simple demo app)
+
+Use this library: https://github.com/hyochan/react-native-iap
 
 It support both IAP and Subscriptions. It supports both iOS and Android.
 
@@ -58,8 +60,17 @@ The run it from xCode (Do NOT run via the React Native script `yarn ios`)
 
 ![](https://github.com/user-attachments/assets/a15b4ba9-4460-40e8-8040-c9081276048b)
 
-For Android, this tutorial should cover it all: https://www.youtube.com/watch?v=u5p1P0gCmJo
+For Android, this tutorial should cover it all: https://www.youtube.com/watch?v=u5p1P0gCmJo   
+In short, create some Licensed Testers in Google Play Console, verify those emails, then use those accounts in Google Play Store.
 
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
+### FAQ
 
+Testing long period subscriptions
+
+Where money cone from
+
+Where money go
+
+Cancellation
