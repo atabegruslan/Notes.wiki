@@ -65,6 +65,7 @@ https://www.youtube.com/watch?v=L7TSyoTP2gg
 - https://www.youtube.com/live/i5UqNMZUUKM
 - https://github.com/RevenueCat/react-native-purchases
 - https://www.revenuecat.com/blog/engineering/ios-in-app-subscription-tutorial-with-storekit-2-and-swift
+- https://www.revenuecat.com/docs/getting-started/entitlements/android-products
 
 # FAQ
 
@@ -94,7 +95,9 @@ Note:
 - Was: Settings > iTunes & App Store   
 - Now: App Store app > scroll down > sign in with Sandbox Apple ID   
 
-Good tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ
+More documentation:   
+- https://developer.apple.com/help/app-store-connect/test-in-app-purchases/overview-of-testing-in-sandbox 
+- https://developer.apple.com/documentation/storekit/testing-in-app-purchases-with-sandbox
 
 #### With Simulator
 
@@ -123,7 +126,20 @@ Then run Simulator from xCode
 
 ![](https://github.com/user-attachments/assets/8cd474e5-e7c5-4154-b3ee-38a9c596a1ff)
 
+More documentations:   
+- https://developer.apple.com/documentation/storekit/testing-an-auto-renewable-subscription
+
 ## Where money come from
+
+### Android
+
+GooglePay / Google Play Store, or physically via a shop
+
+![](https://github.com/user-attachments/assets/0b9ecab6-2c41-4731-bf47-5fa85c988502)
+
+### iOS
+
+Apple pay (which is just a wrapper around credit cards, paypal, momo, ...) or iTunes wallet
 
 ## How do money ultimately reach you
 
@@ -147,3 +163,9 @@ More info: https://developer.apple.com/help/app-store-connect/getting-paid/overv
 ## Cancellation
 
 ![](https://github.com/user-attachments/assets/7465dbfa-db43-40cb-b2ab-d15bdf9b9297)
+
+https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-a-user-cancel-a-subscription-in-my-app
+
+### iOS
+
+More info: https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
