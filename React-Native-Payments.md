@@ -29,32 +29,17 @@ You can actually try it in action without setting up payments in your own AppSto
 See: https://medium.com/dooboolab/react-native-in-app-purchase-121622d26b67   
 PS: Here, no need to add the Payment capability via xCode. Apparently the makers of this already did.  
 
-Create sandbox tester account here: https://appstoreconnect.apple.com/access/users/sandbox   
-Follow this tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ   
-Then you also get email to verify your email.   
-
 On real iPhone:   
-Follow this tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ    
-Was: Settings > iTunes & App Store   
-Now: App Store app → scroll down → sign in with Sandbox Apple ID   
+
+
 
 On Simulator:   
-Follow these tutorials:    
-- https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode 
-- https://developer.apple.com/videos/play/wwdc2020/10659
-- https://www.youtube.com/watch?v=Nf-6IeGXRTY 
 
-So in short:
+So in short: Open react-native-iap-main > IapExample > ios in xCode. 
 
-Open react-native-iap-main > IapExample > ios in xCode. Create a StoreKit Config File (named Products) and an InApp Consumable.  
 
-![](https://github.com/user-attachments/assets/d8a03710-f7d4-483d-96d7-cdbdba55203b)
-
-If the IapExample uses product ID of com.cooni.point1000, then create the same product ID here.   
-
-Then edit the Schema to include the StoreKit Config file.   
-
-![](https://github.com/user-attachments/assets/07916c8a-e4ad-4f8f-ac85-e3a536f1f7a1)
+   
+PS: If the IapExample uses product ID of com.cooni.point1000, then create the same product ID here.    
 
 Tweek the demo example app’s source code, just to view the result data.   
 
@@ -64,10 +49,7 @@ The run it from xCode (Do NOT run via the React Native script `yarn ios`)
 
 ![](https://github.com/user-attachments/assets/a15b4ba9-4460-40e8-8040-c9081276048b)
 
-For Android, this tutorial should cover it all: https://www.youtube.com/watch?v=u5p1P0gCmJo   
-In short, create some Licensed Testers in Google Play Console, verify those emails, then use those accounts in Google Play Store.
-
-![](https://github.com/user-attachments/assets/678d4d11-6c36-4645-8148-e517ffe6d15f)
+To test it in Android: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#android
 
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
@@ -88,7 +70,35 @@ In short, create some Licensed Testers in Google Play Console, verify those emai
 
 ### iOS
 
+#### With real iPhones
+
+Create sandbox tester account here: https://appstoreconnect.apple.com/access/users/sandbox   
+
 ![](https://github.com/user-attachments/assets/98627822-68d8-41fd-88ce-52990b1751ec)
+
+Follow this tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ   
+Then you also get email to verify your email.  
+
+Note:   
+- Was: Settings > iTunes & App Store   
+- Now: App Store app > scroll down > sign in with Sandbox Apple ID   
+
+#### With Simulator
+
+StoreKit Testing:    
+- https://developer.apple.com/documentation/Xcode/setting-up-storekit-testing-in-xcode 
+- https://developer.apple.com/videos/play/wwdc2020/10659
+- https://www.youtube.com/watch?v=Nf-6IeGXRTY 
+
+In xCode: Create a StoreKit Config File (named Products) and an InApp Consumable.  
+
+![](https://github.com/user-attachments/assets/d8a03710-f7d4-483d-96d7-cdbdba55203b)
+
+Then edit the Schema to include the StoreKit Config file.   
+
+![](https://github.com/user-attachments/assets/07916c8a-e4ad-4f8f-ac85-e3a536f1f7a1)
+
+Then run Simulator from xCode
 
 ## Testing long period subscriptions
 
