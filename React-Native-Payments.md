@@ -2,7 +2,7 @@
 
 Introductory article: https://docs.expo.dev/guides/in-app-purchases
 
-## Start with testing (with a simple demo app)
+## Start with react-native-iap's simple demo app
 
 Use this library: https://github.com/hyochan/react-native-iap
 
@@ -53,9 +53,18 @@ To test it on Android: https://github.com/atabegruslan/Notes/wiki/React-Native-P
 
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
+## Another good tutorial of plain IAP in RN
+
+https://www.youtube.com/watch?v=L7TSyoTP2gg
+
 # With RevenueCat
 
-
+- https://www.youtube.com/live/bE6eyZcU89U
+- https://www.youtube.com/watch?v=IbviHzKHDXY
+- https://www.youtube.com/watch?v=UErKquhKUVA
+- https://www.youtube.com/live/i5UqNMZUUKM
+- https://github.com/RevenueCat/react-native-purchases
+- https://www.revenuecat.com/blog/engineering/ios-in-app-subscription-tutorial-with-storekit-2-and-swift
 
 # FAQ
 
@@ -82,6 +91,8 @@ Then you also get email to verify your email.
 Note:   
 - Was: Settings > iTunes & App Store   
 - Now: App Store app > scroll down > sign in with Sandbox Apple ID   
+
+Good tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ
 
 #### With Simulator
 
