@@ -1,5 +1,7 @@
 # Plain basic method (without RevenueCat)
 
+Introductory article: https://docs.expo.dev/guides/in-app-purchases
+
 ## Start with testing (with a simple demo app)
 
 Use this library: https://github.com/hyochan/react-native-iap
@@ -63,14 +65,47 @@ The run it from xCode (Do NOT run via the React Native script `yarn ios`)
 For Android, this tutorial should cover it all: https://www.youtube.com/watch?v=u5p1P0gCmJo   
 In short, create some Licensed Testers in Google Play Console, verify those emails, then use those accounts in Google Play Store.
 
+![](https://github.com/user-attachments/assets/678d4d11-6c36-4645-8148-e517ffe6d15f)
+
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
-### FAQ
+# With RevenueCat
 
-Testing long period subscriptions
 
-Where money cone from
 
-Where money go
+# FAQ
 
-Cancellation
+## Testing without real money (ie: with dummy tester)
+
+## Testing long period subscriptions
+
+### Android
+
+![](https://github.com/user-attachments/assets/6eadd2f0-f81e-42c5-bf3e-01e4b41fc596)
+
+### iOS
+
+![](https://github.com/user-attachments/assets/8cd474e5-e7c5-4154-b3ee-38a9c596a1ff)
+
+## Where money come from
+
+## How do money ultimately reach you
+
+### Android
+
+Ensure your info is setup here:
+
+![](https://github.com/user-attachments/assets/768a84e9-f06d-4aea-8faa-e3c54b35949a)
+
+More info:   
+- https://developer.android.com/google/play/billing 
+- https://support.google.com/googleplay/android-developer/answer/10281818?hl=en 
+
+### iOS
+
+Ensure your info is setup here:   
+https://appstoreconnect.apple.com > "Agreements, Tax & Banking"   
+
+More info: https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments   
+
+## Cancellation
