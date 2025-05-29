@@ -77,6 +77,8 @@ In short, create some Licensed Testers in Google Play Console, verify those emai
 
 ![](https://github.com/user-attachments/assets/678d4d11-6c36-4645-8148-e517ffe6d15f)
 
+More documentation: https://developer.android.com/google/play/billing/test 
+
 ### iOS
 
 #### With real iPhones
