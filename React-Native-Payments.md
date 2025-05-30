@@ -53,6 +53,44 @@ To test it on Android: https://github.com/atabegruslan/Notes/wiki/React-Native-P
 
 However, as of now, if you run `yarn android:play`, you will notice that it won't work, because nowadays Android is unstable.  
 
+## Code it up yourself
+
+Reference: https://react-native-iap.hyo.dev/docs/get-started/
+
+Step 0: Set up on AppStoreConnect and Google Play Console
+
+Set up these pre-requisites first in Apple and Google: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#how-do-money-ultimately-reach-you
+
+Apple: AppStoreConnect > Go into App > Left Side Menu > App Store section > Monetization subsection: In App Purchases or Subscriptions
+
+Android: Google Play Console > Go into App > Left Side Menu > Monetize with Play section > Products subsection > In App Products or Subscriptions
+
+Note:
+
+![](https://github.com/user-attachments/assets/1736357d-c777-4c3b-97e5-31b818893e14)
+
+![](https://github.com/user-attachments/assets/0ecbbcab-b3f5-4127-9743-3d8e0446fb7a)
+
+Step 1: `npx expo install react-native-iap`
+
+Step 2: in `app.json`, add:
+```
+{
+ "expo": {
+   "plugins": ["react-native-iap"]
+ }
+}
+```
+If step 1 didn't automatically do that.
+
+Step 3 (ios only): Open `ios` folder in xCode, add the In App Purchase capability. Here is how you can add a capability: https://developer.apple.com/documentation/xcode/adding-capabilities-to-your-app  
+
+Step 4: https://github.com/hyochan/react-native-iap/blob/main/docs/docs/api-reference/hooks.md#installation
+
+Step 5: 
+
+
+
 ## Another good tutorial of plain IAP in RN
 
 https://www.youtube.com/watch?v=L7TSyoTP2gg
