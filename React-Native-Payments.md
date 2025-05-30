@@ -89,6 +89,67 @@ If step 1 didn't automatically do that.
 
 **Step 5**: 
 
+Todo: beyond here, I am not sure yet
+
+Initialize Connection:   
+In your component, initialize the connection to the store: `import { initConnection } from 'react-native-iap'; useEffect(() => { initConnection().catch(() => {}); }, []);`
+
+Fetch Products:   
+To get your in-app products (IAPs): `import { getProducts } from 'react-native-iap'; const products = await getProducts({ skus: ['product_id'] });`
+
+Request Purchase:   
+Trigger the purchase flow: `import { requestPurchase } from 'react-native-iap'; await requestPurchase({ sku: 'product_id' });`
+
+Handle Purchase Updates:   
+Listen for purchase updates: `import { purchaseUpdatedListener, finishTransaction } from 'react-native-iap'; const purchaseUpdateSubscription = purchaseUpdatedListener(async (purchase) => { const { transactionReceipt } = purchase; if (transactionReceipt) { // Handle transaction, send receipt to your server for validation await finishTransaction({ purchase, isConsumable: true }); } }); return () => { purchaseUpdateSubscription.remove(); };`
+
+Subscriptions:    
+For subscriptions, you can follow similar steps to IAPs: Fetch Subscriptions: `import { getSubscriptions } from 'react-native-iap'; const subscriptions = await getSubscriptions({ skus: ['subscription_id'] }); Request Subscription: import { requestSubscription } from 'react-native-iap'; await requestSubscription({ sku: 'subscription_id' });`
+
+Validate Receipts:    
+Note: Receipt validation should be done using the App Store Server API (Apple) for iOS and Google Play Developer API (Android).
+
+Android
+
+1/ Auth first. Need: OAuth 2.0 access token (Google service account).   
+2/ These checks if the purchase is valid, refunded, etc: 
+https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get
+or https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get (purchaseToken is the token obtained from within the mobile app after purchase)
+
+Apple
+
+1/ Auth first. Need: 
+- Private key (.p8)
+- Key ID
+- Issuer ID
+=> JWT
+
+2/ Getting the full purchase data: 
+https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
+https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
+
+Save data to be used as evidence if in need later
+
+Android
+
+Save the purchaseToken when the purchase happens.
+Use it with the Play Developer API to fetch status (orderId, refund, etc).
+Save: purchaseToken, productId, orderId, purchaseTime.
+
+Other than that:
+Monetize > Reports → sales & retention data
+Products / Subscriptions setup
+
+Apple
+
+You must save the receipt and parse it server-side (using verifyReceipt or App Store Server API).
+Save: transaction_id, product_id, purchase_date.
+Later, use that data to confirm/refute disputes.
+
+Other than that:
+
+Sales & Trends → aggregate reports
+Financial Reports → revenue summaries
 
 
 ## Another good tutorial of plain IAP in RN
