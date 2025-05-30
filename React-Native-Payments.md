@@ -57,6 +57,8 @@ However, as of now, if you run `yarn android:play`, you will notice that it won'
 
 Reference: https://react-native-iap.hyo.dev/docs/get-started/
 
+### Steps
+
 **Step 0**: Set up on AppStoreConnect and Google Play Console
 
 Set up these pre-requisites first in Apple and Google: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#how-do-money-ultimately-reach-you
@@ -92,69 +94,117 @@ If step 1 didn't automatically do that.
 Todo: beyond here, I am not sure yet
 
 Initialize Connection:   
-In your component, initialize the connection to the store: `import { initConnection } from 'react-native-iap'; useEffect(() => { initConnection().catch(() => {}); }, []);`
+In your component, initialize the connection to the store:    
+```
+import { initConnection } from 'react-native-iap'; 
+
+useEffect(() => { 
+    initConnection().catch(() => {}); 
+}, []);
+````
 
 Fetch Products:   
-To get your in-app products (IAPs): `import { getProducts } from 'react-native-iap'; const products = await getProducts({ skus: ['product_id'] });`
+To get your in-app products (IAPs):    
+```
+import { getProducts } from 'react-native-iap'; 
+
+const products = await getProducts({ skus: ['product_id'] });
+```
 
 Request Purchase:   
-Trigger the purchase flow: `import { requestPurchase } from 'react-native-iap'; await requestPurchase({ sku: 'product_id' });`
+Trigger the purchase flow:    
+```
+import { requestPurchase } from 'react-native-iap'; 
+
+await requestPurchase({ sku: 'product_id' });
+```
 
 Handle Purchase Updates:   
-Listen for purchase updates: `import { purchaseUpdatedListener, finishTransaction } from 'react-native-iap'; const purchaseUpdateSubscription = purchaseUpdatedListener(async (purchase) => { const { transactionReceipt } = purchase; if (transactionReceipt) { // Handle transaction, send receipt to your server for validation await finishTransaction({ purchase, isConsumable: true }); } }); return () => { purchaseUpdateSubscription.remove(); };`
+Listen for purchase updates:    
+```
+import { purchaseUpdatedListener, finishTransaction } from 'react-native-iap'; 
+
+const purchaseUpdateSubscription = purchaseUpdatedListener(async (purchase) => {
+    const { transactionReceipt } = purchase;
+    if (transactionReceipt) {
+        // Handle transaction, send receipt to your server for validation
+        await finishTransaction({ purchase, isConsumable: true });
+    }
+});
+
+return () => {
+    purchaseUpdateSubscription.remove();
+};
+```
 
 Subscriptions:    
-For subscriptions, you can follow similar steps to IAPs: Fetch Subscriptions: `import { getSubscriptions } from 'react-native-iap'; const subscriptions = await getSubscriptions({ skus: ['subscription_id'] }); Request Subscription: import { requestSubscription } from 'react-native-iap'; await requestSubscription({ sku: 'subscription_id' });`
+For subscriptions, you can follow similar steps to IAPs:   
 
-Validate Receipts:    
-Note: Receipt validation should be done using the App Store Server API (Apple) for iOS and Google Play Developer API (Android).
+Fetch Subscriptions:
 
-Android
+```
+import { getSubscriptions } from 'react-native-iap';
 
-1/ Auth first. Need: OAuth 2.0 access token (Google service account).   
-2/ These checks if the purchase is valid, refunded, etc: 
-https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get
-or https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get (purchaseToken is the token obtained from within the mobile app after purchase)
+const subscriptions = await getSubscriptions({ skus: ['subscription_id'] });
+```
 
-Apple
+Request Subscription:   
 
-1/ Auth first. Need: 
-- Private key (.p8)
-- Key ID
-- Issuer ID
-=> JWT
+```
+import { requestSubscription } from 'react-native-iap';
 
-2/ Getting the full purchase data: 
-https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
-https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
+await requestSubscription({ sku: 'subscription_id' });
+```
 
-Save data to be used as evidence if in need later
+### "Validate" Receipts
 
-Android
+Disclaimer: This nominally "validating receipt" step is actually more like a results retrieval step.
 
-Save the purchaseToken when the purchase happens.
-Use it with the Play Developer API to fetch status (orderId, refund, etc).
-Save: purchaseToken, productId, orderId, purchaseTime.
+**Google Play Developer API**
 
-Other than that:
-Monetize > Reports → sales & retention data
-Products / Subscriptions setup
+1. `purchaseToken` will be obtained from the mobile app after purchase.  
+2. Need OAuth2 access token from Google service account.   
+3. Checks if the purchase is valid, refunded, etc:   
+- For IAP: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get  
+- For Subscription: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get   
 
-Apple
+Other resources:
+- https://gist.github.com/derrek/763ef95c71491833ae3c1e4acad6785e (maybe ?)
+- https://stackoverflow.com/questions/35127086/android-inapp-purchase-receipt-validation-google-play (maybe ?)
 
-You must save the receipt and parse it server-side (using verifyReceipt or App Store Server API).
-Save: transaction_id, product_id, purchase_date.
-Later, use that data to confirm/refute disputes.
+**App Store Server API** 
 
-Other than that:
+1. Use Private key (.p8) , Key ID & Issuer ID to obtain JWT.   
+2. Getting the full purchase data:  
+- https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
+- https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
 
-Sales & Trends → aggregate reports
-Financial Reports → revenue summaries
+### Data to keep to confirm/refute disputes later
 
+**Android**
 
-## Another good tutorial of plain IAP in RN
+- purchaseToken - Obtained when the purchase happens. Use it with the Play Developer API to fetch status (orderId, refund, etc).
+- orderId
+- productId
+- purchaseTime
 
-https://www.youtube.com/watch?v=L7TSyoTP2gg
+There's also:
+- Monetize > Reports > sales & retention data
+
+**iOS**
+
+- transaction_id
+- product_id
+- purchase_date
+
+There's also:
+- Sales & Trends > aggregate reports
+- Financial Reports > revenue summaries
+
+## Another good tutorial of plain IAP and Subscriptions in React Native
+
+- https://www.youtube.com/watch?v=L7TSyoTP2gg
+- https://medium.com/@subtain.techling/subscription-in-react-native-a-comprehensive-guide-75fa1ec34f95
 
 # With RevenueCat
 
@@ -268,4 +318,23 @@ https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-
 
 ### iOS
 
-More info: https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
+More info: 
+- https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
+- https://developer.apple.com/forums/thread/85636 (unsure ?)
+
+---
+
+# Other general and useful resources
+
+## Android
+
+- https://developer.android.com/google/play/billing/integrate
+- https://developer.android.com/google/play/billing/subscriptions
+- https://support.google.com/googleplay/android-developer/answer/1153481?hl=en&sjid=10682715252229488722-NC
+- https://support.google.com/googleplay/android-developer/answer/140504?hl=en-GB&sjid=18411447860957700209-NC
+
+## iOS
+
+- https://developer.apple.com/videos/play/wwdc2021/10114
+- https://developer.apple.com/help/app-store-connect/offer-promo-codes/request-and-manage-promo-codes
+
