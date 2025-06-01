@@ -89,6 +89,36 @@ If step 1 didn't automatically do that.
 
 **Step 4**: https://github.com/hyochan/react-native-iap/blob/main/docs/docs/api-reference/hooks.md#installation
 
+If you are using `expo-router` and your existing code is like this:
+
+```
+export default function RootLayout() { 
+    return(
+        <Stack>
+            <Stack.Screen name="index" />
+        </Stack>
+    )
+}
+```
+
+then add it in this way:
+
+```
+import { withIAPContext } from 'react-native-iap';
+
+function RootLayout() { 
+    return(
+        <Stack>
+            <Stack.Screen name="index" />
+        </Stack>
+    )
+}
+
+export default withIAPContext(RootLayout);
+```
+
+If you are using React Navigation, you can imitate this https://github.com/hyochan/react-native-iap/blob/main/IapExample/src/navigators/StackNavigator.tsx#L18
+
 **Step 5**: 
 
 Todo: beyond here, I am not sure yet
