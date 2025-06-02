@@ -63,15 +63,31 @@ Reference: https://react-native-iap.hyo.dev/docs/get-started/
 
 Set up these pre-requisites first in Apple and Google: https://github.com/atabegruslan/Notes/wiki/React-Native-Payments#how-do-money-ultimately-reach-you
 
-Apple: AppStoreConnect > Go into App > Left Side Menu > App Store section > Monetization subsection: In App Purchases or Subscriptions
+iOS: AppStoreConnect > Go into App > Left Side Menu > App Store section > Monetization subsection: In App Purchases or Subscriptions
 
 Android: Google Play Console > Go into App > Left Side Menu > Monetize with Play section > Products subsection > In App Products or Subscriptions
+
+Creating IAP in Apple and Google is straightforward. But creating Subscriptions can be a bit more confusing.
+
+Here are 2 good tutorials for creating Subscriptions in Apple and Google:   
+- Apple: https://www.youtube.com/watch?v=vg_XKY6VtX8
+- Google: https://www.youtube.com/watch?v=ak4WiPK6HwE
+
+**Tricky Part 1**: In Apple, after you filled all the required fields for Subscription, but you still see a "missing metadata" status. That's because you should also enter some Localizations for its Subscription Group.
+
+**Tricky Part 2**: In Google, when you fill out the prices for all the countries, it may seem like that you are forced to manually enter all the prices for all the countries. But rather you should use the "Set Prices" button here: https://youtu.be/ak4WiPK6HwE?t=254
 
 Note for Apple:
 
 ![](https://github.com/user-attachments/assets/1736357d-c777-4c3b-97e5-31b818893e14)
 
 ![](https://github.com/user-attachments/assets/0ecbbcab-b3f5-4127-9743-3d8e0446fb7a)
+
+So, **Tricky Part 3**: If you already had a previous build released, and your dashboard looks like this:
+
+![](https://github.com/user-attachments/assets/636cba70-0952-4a00-bc71-3b46d0628ca8)
+
+Then you should first cancel that release and then continue.
 
 **Step 1**: `npx expo install react-native-iap`
 
