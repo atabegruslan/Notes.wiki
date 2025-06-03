@@ -202,6 +202,10 @@ import { requestSubscription } from 'react-native-iap';
 await requestSubscription({ sku: 'subscription_id' });
 ```
 
+#### Things that may go wrong:   
+- Buying Android Subscription, getting `Error: Billing is unavailable. This may be a problem with your device, or the Play Store may be down.`: https://github.com/hyochan/react-native-iap/issues/1243#issuecomment-1709854926
+- Buying Android Subscription, getting Item Unavailable Error: https://github.com/hyochan/react-native-iap/issues/618#issuecomment-565736823
+
 ### "Validate" Receipts
 
 Disclaimer: This nominally "validating receipt" step is actually more like a results retrieval step.
@@ -362,7 +366,17 @@ More info: https://developer.apple.com/help/app-store-connect/getting-paid/overv
 
 https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-a-user-cancel-a-subscription-in-my-app
 
+### Android
+
+How to cancel: https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid
+
+Webhook that fires when cancellation happens: (unsure)
+
 ### iOS
+
+How to cancel: https://www.youtube.com/shorts/VhEVpWFWG48
+
+Webhook that fires when cancellation happens: https://stackoverflow.com/a/48372027/21917494
 
 More info: 
 - https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
