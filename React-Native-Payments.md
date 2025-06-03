@@ -370,7 +370,7 @@ https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-
 
 How to cancel: https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid
 
-Webhook that fires when cancellation happens: (unsure)
+Webhook that fires when cancellation happens: https://developer.android.com/google/play/billing/rtdn-reference
 
 ### iOS
 
