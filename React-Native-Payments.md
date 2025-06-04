@@ -140,14 +140,13 @@ If you are using React Navigation, you can imitate this https://github.com/hyoch
 Todo: beyond here, I am not sure yet
 
 Initialize Connection:   
-In your component, initialize the connection to the store:    
-```
-import { initConnection } from 'react-native-iap'; 
 
-useEffect(() => { 
-    initConnection().catch(() => {}); 
-}, []);
-````
+`import { initConnection, endConnection } from 'react-native-iap';`
+
+At the beginning, initialize the connection to the store:    
+`await initConnection();`
+
+At the end, if there is a connection, end it by `endConnection()`
 
 Fetch Products:   
 To get your in-app products (IAPs):    
@@ -199,7 +198,47 @@ Request Subscription:
 ```
 import { requestSubscription } from 'react-native-iap';
 
-await requestSubscription({ sku: 'subscription_id' });
+// await requestSubscription({ sku: 'product_id' }); // This way is insufficient actually
+
+// You actually need to do it this way
+await requestSubscription({
+    'product_id',
+    ...(offerToken && { subscriptionOffers: [{ sku, offerToken }] }),
+});
+```
+
+More info about the required Offer Token: https://github.com/hyochan/react-native-iap/issues/2155#issuecomment-1689152125
+
+You can obtain the Offer Token by `import { useIAP } from 'react-native-iap';` then `const { subscriptions } = useIAP();`.
+
+The contents of `subscriptions`:
+
+```
+[
+   {
+      "description":"",
+      "name":"the title",
+      "platform":"android",
+      "productId":"xxx.yyy.zzz",
+      "productType":"subs",
+      "subscriptionOfferDetails":[
+         {
+            "basePlanId":"the-base-plan-name",
+            "offerId":null,
+            "offerTags":[
+               
+            ],
+            "offerToken":"Xxxx==",
+            "pricingPhases":{
+               "pricingPhaseList":[
+                  "Array"
+               ]
+            }
+         }
+      ],
+      "title":"the title (xxx.yyy.zzz (unreviewed))"
+   }
+]
 ```
 
 #### Things that may go wrong:   
