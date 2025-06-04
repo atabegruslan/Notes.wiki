@@ -89,6 +89,12 @@ So, **Tricky Part 3**: If you already had a previous build released, and your da
 
 Then you should first cancel that release and then continue.
 
+Additional notes:   
+- With IAP, Apple will also require that the Account Holder must accept the Paid Apps Agreement in the Business section of AppStoreConnect.
+- With Subscriptions, Apple will also require a Terms of Use link. It can either be Apple's standard EULA: https://www.apple.com/legal/internet-services/itunes/dev/stdeula , or you can upload your own custom EULA to AppStoreConnect: https://developer.apple.com/help/app-store-connect/manage-app-information/provide-a-custom-license-agreement . Then you can paste the link into the App's Description:   
+
+![](https://github.com/user-attachments/assets/ab0b1317-989c-4c5c-be1b-79478a5d9318)
+
 **Step 1**: `npx expo install react-native-iap`
 
 **Step 2**: in `app.json`, add:
@@ -190,7 +196,7 @@ Fetch Subscriptions:
 ```
 import { getSubscriptions } from 'react-native-iap';
 
-const subscriptions = await getSubscriptions({ skus: ['subscription_id'] });
+const subscriptions = await getSubscriptions({ skus: ['product_id'] });
 ```
 
 Request Subscription:   
