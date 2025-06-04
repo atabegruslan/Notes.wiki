@@ -194,31 +194,58 @@ For subscriptions, you can follow similar steps to IAPs:
 Fetch Subscriptions:
 
 ```
-import { getSubscriptions } from 'react-native-iap';
+import { getSubscriptions, requestSubscription } from 'react-native-iap';
 
-const subscriptions = await getSubscriptions({ skus: ['product_id'] });
+const subscriptions = await getSubscriptions({ skus: ['product_id'] }); // This step is needed in iOS
+const result = await requestSubscription({ sku: 'product_id' }); // This way is insufficient in Android
+
+// In Android, you actually need to do it this way
+// await requestSubscription({
+//     'product_id',
+//     ...(offerToken && { subscriptionOffers: [{ sku, offerToken }] }),
+// });
 ```
 
-Request Subscription:   
-
+`subscriptions`:   
 ```
-import { requestSubscription } from 'react-native-iap';
-
-// await requestSubscription({ sku: 'product_id' }); // This way is insufficient actually
-
-// You actually need to do it this way
-await requestSubscription({
-    'product_id',
-    ...(offerToken && { subscriptionOffers: [{ sku, offerToken }] }),
-});
+[
+   {
+      "localizedPrice":"$24.99",
+      "type":"subs",
+      "price":"24.99",
+      "introductoryPricePaymentModeIOS":"",
+      "currency":"USD",
+      "title":"1 month subscription for calls",
+      "introductoryPriceSubscriptionPeriodIOS":"",
+      "introductoryPrice":"",
+      "introductoryPriceAsAmountIOS":"",
+      "description":"bla bla bla",
+      "discounts":[
+         
+      ],
+      "introductoryPriceNumberOfPeriodsIOS":"",
+      "subscriptionPeriodNumberIOS":"1",
+      "countryCode":"USA",
+      "subscriptionPeriodUnitIOS":"MONTH",
+      "productId":"your.product.id",
+      "platform":"ios"
+   }
+]
 ```
 
-More info about the required Offer Token: https://github.com/hyochan/react-native-iap/issues/2155#issuecomment-1689152125
+`result`:   
+```
+{
+      "productId":"your.product.id",
+      "transactionId":"0",
+      "transactionReceipt":"MIAGC…xo/4MAAAAAAAA=",
+      "transactionDate":1749025582877
+}
+```
 
-You can obtain the Offer Token by `import { useIAP } from 'react-native-iap';` then `const { subscriptions } = useIAP();`.
-
-The contents of `subscriptions`:
-
+**More info about the required Offer Token in Android**: https://github.com/hyochan/react-native-iap/issues/2155#issuecomment-1689152125 .    
+You can obtain the Offer Token by `import { useIAP } from 'react-native-iap';` then `const { subscriptions } = useIAP();`.    
+The contents of `subscriptions`:    
 ```
 [
    {
@@ -359,7 +386,11 @@ Then edit the Schema to include the StoreKit Config file.
 
 ![](https://github.com/user-attachments/assets/07916c8a-e4ad-4f8f-ac85-e3a536f1f7a1)
 
-Then run Simulator from xCode
+Then run Simulator from xCode (Press the Play button near the top left of xCode).
+
+If you are using React Native, then DONT run it via the React Native script in terminal. You must run it from xCode, otherwise the StoreKit config file won't be taken into account.
+
+If you are using React Native Expo, and after you pressed the Play button in xCode, you got the error saying that it cant connect to the server. Then you need to first run in the terminal `npx expo run:ios` and keep it running. Then run from xCode by pressing the Play button.
 
 ## Testing long period subscriptions
 
