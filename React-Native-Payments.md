@@ -189,9 +189,6 @@ return () => {
 ```
 
 Subscriptions:    
-For subscriptions, you can follow similar steps to IAPs:   
-
-Fetch Subscriptions:
 
 ```
 import { getSubscriptions, requestSubscription } from 'react-native-iap';
