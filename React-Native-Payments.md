@@ -449,7 +449,7 @@ Webhook that fires when cancellation happens: https://developer.android.com/goog
 
 How to cancel: https://www.youtube.com/shorts/VhEVpWFWG48
 
-Webhook that fires when cancellation happens: https://stackoverflow.com/a/48372027/21917494
+Webhook that fires when cancellation happens: https://developer.apple.com/documentation/appstoreservernotifications 
 
 More info: 
 - https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
