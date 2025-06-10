@@ -528,7 +528,7 @@ https://appstoreconnect.apple.com
 
 Login at: https://idmsa.apple.com/appleauth/auth/signin 
   
-Apple support https://developer.apple.com/contact/topic/select 
+Apple support https://developer.apple.com/contact/topic/select , https://developer.apple.com/support
 
 `devprograms@apple.com`
 
