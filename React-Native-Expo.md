@@ -129,6 +129,20 @@ References
 
 ## Push notification
 
+Awesome tutorial:   
+- https://docs.expo.dev/push-notifications/push-notifications-setup
+  - https://docs.expo.dev/push-notifications/fcm-credentials
+  - https://www.youtube.com/watch?v=BCCjGtKtBjE
+    - https://docs.expo.dev/push-notifications/push-notifications-setup/#add-a-minimal-working-example
+    - https://github.com/betomoedano/expo-notifications-app
+
+Others:  
+- https://docs.expo.dev/push-notifications/sending-notifications-custom
+- https://docs.expo.dev/push-notifications/sending-notifications
+- https://docs.expo.dev/push-notifications/receiving-notifications
+- https://developer.apple.com/documentation/usernotifications
+- https://firebase.google.com/docs/cloud-messaging/android/client
+- https://firebase.google.com/docs/cloud-messaging/ios/client
 - https://www.npmjs.com/package/react-native-push-notification
 - https://www.youtube.com/watch?v=MjdF5HM05ls
 - https://firebase.google.com/docs/cloud-messaging/ios/client
