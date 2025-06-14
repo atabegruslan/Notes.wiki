@@ -136,6 +136,9 @@ Awesome tutorial:
     - https://docs.expo.dev/push-notifications/push-notifications-setup/#add-a-minimal-working-example
     - https://github.com/betomoedano/expo-notifications-app
 
+For backend:
+- https://github.com/expo/expo-server-sdk-node
+
 Others:  
 - https://docs.expo.dev/push-notifications/sending-notifications-custom
 - https://docs.expo.dev/push-notifications/sending-notifications
