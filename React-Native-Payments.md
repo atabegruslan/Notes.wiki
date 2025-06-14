@@ -358,11 +358,24 @@ Create sandbox tester account here: https://appstoreconnect.apple.com/access/use
 ![](https://github.com/user-attachments/assets/98627822-68d8-41fd-88ce-52990b1751ec)
 
 Follow this tutorial: https://www.youtube.com/watch?v=GeB2ws0YgsQ   
-Then you also get email to verify your email.  
 
-Note:   
-- Was: Settings > iTunes & App Store   
-- Now: App Store app > scroll down > sign in with Sandbox Apple ID   
+Then you also get email to verify your email and may subsequently setup a 2FA.
+
+Enable iPhone's developer mode. Check iPhone > Settings > Privacy and Security. If you don't see Developer Mode, then enable it.
+
+iPhone > Settings > Developer > Sandbox Apple Account 
+ 
+Now get your app via TestFlight. Learn how to use TestFlight here: (todo)
+
+Once you got your app installed, find your subscription button and press it. You will see:
+
+![](https://github.com/user-attachments/assets/395b6aa4-1bdb-4fce-a676-52ac5392162b)
+
+Then click the Apple icon on your Mac's top left > System Settings. Add your Apple account here in order to receive 2FAs.
+
+![](https://github.com/user-attachments/assets/fed54461-f026-45a8-a9da-f947436a5b5f)
+
+Then you'll either see successful or unsuccessful result.
 
 More documentation:   
 - https://developer.apple.com/help/app-store-connect/test-in-app-purchases/overview-of-testing-in-sandbox 
