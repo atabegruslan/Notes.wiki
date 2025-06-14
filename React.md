@@ -182,6 +182,8 @@ To let parent control a functionality of child
 
 ![](https://github.com/user-attachments/assets/ada8b134-eecd-4eba-b35a-32bc2c590fb9)
 
+A more up to date code example: https://gist.github.com/atabegruslan/aacbd387305dcd76c03f36d83de4201e
+
 #### `useReducer`
 
 ![](https://github.com/user-attachments/assets/79fe7d5b-fd15-4573-8828-33d3d85689a1)
