@@ -139,6 +139,9 @@ Awesome tutorial:
 For backend:
 - https://github.com/expo/expo-server-sdk-node
 
+Tools:
+- https://expo.dev/notifications
+
 Others:  
 - https://docs.expo.dev/push-notifications/sending-notifications-custom
 - https://docs.expo.dev/push-notifications/sending-notifications
