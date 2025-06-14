@@ -365,7 +365,7 @@ Enable iPhone's developer mode. Check iPhone > Settings > Privacy and Security. 
 
 iPhone > Settings > Developer > Sandbox Apple Account 
  
-Now get your app via TestFlight. Learn how to use TestFlight here: (todo)
+Now get your app via TestFlight. Learn how to use TestFlight here: https://github.com/atabegruslan/Notes/wiki/Testing#testflight
 
 Once you got your app installed, find your subscription button and press it. You will see:
 
