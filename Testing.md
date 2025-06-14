@@ -24,4 +24,12 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 - https://docs.expo.dev/build/internal-distribution
 - https://docs.expo.dev/build-reference/apk
 
+## Others
+
+- https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device#Connect-real-devices-to-your-Mac
+
 # Android
+
+## Others
+
+- https://docs.expo.dev/build-reference/apk
