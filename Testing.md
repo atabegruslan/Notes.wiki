@@ -30,10 +30,6 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 # Android
 
-## Easiest way
-
-Transfer `{PROJECT}/android/app/build/outputs/apk/debug/app-debug.apk` to your android phone
-
 ## Others
 
 - https://docs.expo.dev/build-reference/apk
