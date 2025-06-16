@@ -30,6 +30,17 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 # Android
 
+## Easiest way
+
+Build by
+
+```
+cd android 
+./gradlew assembleRelease
+```
+
+Then transfer `{project}/android/app/build/outputs/apk/release/app-release.apk` onto your Android Phone.
+
 ## Others
 
 - https://docs.expo.dev/build-reference/apk
