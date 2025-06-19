@@ -199,11 +199,11 @@ Subscriptions for Android:
 ```
 import { getSubscriptions, requestSubscription, useIAP } from 'react-native-iap';
 
-const { subscriptions } = useIAP();
+const { subscriptions } = useIAP();  // Note 2: otherwise this subscriptions is empty.
 
 const offerToken = subscriptions[i].subscriptionOfferDetails[j].offerToken;
 
-await getSubscriptions({ skus: ['your.product.id'] });
+await getSubscriptions({ skus: ['your.product.id'] }); // Note 1: Need to call this first (eg. in useEffect),
 await requestSubscription({
     'your.product.id',
     subscriptionOffers:[
