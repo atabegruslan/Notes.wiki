@@ -141,9 +141,7 @@ export default withIAPContext(RootLayout);
 
 If you are using React Navigation, you can imitate this https://github.com/hyochan/react-native-iap/blob/main/IapExample/src/navigators/StackNavigator.tsx#L18
 
-**Step 5**: 
-
-Todo: beyond here, I am not sure yet
+**Step 5**: The code   
 
 Initialize Connection:   
 
@@ -154,8 +152,151 @@ At the beginning, initialize the connection to the store:
 
 At the end, if there is a connection, end it by `endConnection()`
 
-Fetch Products:   
-To get your in-app products (IAPs):    
+Subscriptions for iOS:    
+```
+import { getSubscriptions, requestSubscription } from 'react-native-iap';
+
+const subscriptions = await getSubscriptions({ skus: ['your.product.id'] });
+const result = await requestSubscription({ sku: 'your.product.id' });
+```
+
+`subscriptions`:   
+```
+[{
+  "countryCode":"USA",
+  "currency":"USD",
+  "description":"bla bla",
+  "discounts":[
+   
+  ],
+  "introductoryPrice":"",
+  "introductoryPriceAsAmountIOS":"",
+  "introductoryPriceNumberOfPeriodsIOS":"",
+  "introductoryPricePaymentModeIOS":"",
+  "introductoryPriceSubscriptionPeriodIOS":"",
+  "localizedPrice":"$55.99",
+  "platform":"ios",
+  "price":"55.99",
+  "productId":"your.product.id",
+  "subscriptionPeriodNumberIOS":"1",
+  "subscriptionPeriodUnitIOS":"MONTH",
+  "title":"bla bla",
+  "type":"subs"
+}]
+```
+
+`result`:   
+```
+{
+      "productId":"your.product.id",
+      "transactionId":"0",
+      "transactionReceipt":"MIAGC…xo/4MAAAAAAAA=",
+      "transactionDate":1749025582877
+}
+```
+
+Subscriptions for Android:    
+```
+import { getSubscriptions, requestSubscription, useIAP } from 'react-native-iap';
+
+const { subscriptions } = useIAP();
+
+const offerToken = subscriptions[i].subscriptionOfferDetails[j].offerToken;
+
+await getSubscriptions({ skus: ['your.product.id'] });
+await requestSubscription({
+    'your.product.id',
+    subscriptionOffers:[
+      {
+        sku: 'your.product.id',
+        offerToken: offerToken,
+      }
+    ]
+});
+```
+
+**More info about the required Offer Token in Android**: https://github.com/hyochan/react-native-iap/issues/2155#issuecomment-1689152125 .    
+ 
+`subscriptions`:    
+```
+[
+   {
+      "description":"",
+      "name":"bla bla",
+      "platform":"android",
+      "productId":"your.product.id",
+      "productType":"subs",
+      "subscriptionOfferDetails":[
+         {
+            "basePlanId":"the-base-plan-name",
+            "offerId":null,
+            "offerTags":[
+               
+            ],
+            "offerToken":"Xxxx==",
+            "pricingPhases":{
+               "pricingPhaseList":[
+                  "Array"
+               ]
+            }
+         }
+      ],
+      "title":"bla bla (your.product.id (unreviewed))"
+   }
+]
+```
+
+`result`:  
+```
+{
+  "autoRenewingAndroid":true,
+  "dataAndroid": { // STRINGIFIED
+      "orderId":"GPA.3304-5343-1082-12882",
+      "packageName":"xxx.yyy.zzz",
+      "productId":"your.product.id",
+      "purchaseTime":1750295050933,
+      "purchaseState":0,
+      "purchaseToken":"keino...7RZlqY",
+      "quantity":1,
+      "autoRenewing":true,
+      "acknowledged":false
+  },
+  "developerPayloadAndroid":"",
+  "isAcknowledgedAndroid":false,
+  "obfuscatedAccountIdAndroid":"",
+  "obfuscatedProfileIdAndroid":"",
+  "packageNameAndroid":"xxx.yyy.zzz",
+  "productId":"your.product.id",
+  "productIds":[
+      "your.product.id"
+  ],
+  "purchaseStateAndroid":1,
+  "purchaseToken":"keino...7RZlqY",
+  "signatureAndroid":"yUzi...vcyww==",
+  "transactionDate":1750295050933,
+  "transactionId":"GPA.3304-5343-1082-12882",
+  "transactionReceipt": { // STRINGIFIED
+      "orderId":"GPA.3304-5343-1082-12882",
+      "packageName":"xxx.yyy.zzz",
+      "productId":"your.product.id",
+      "purchaseTime":1750295050933,
+      "purchaseState":0,
+      "purchaseToken":"keino...7RZlqY",
+      "quantity":1,
+      "autoRenewing":true,
+      "acknowledged":false
+  }
+}
+```
+
+#### Things that may go wrong:   
+- Buying Android Subscription, getting `Error: Billing is unavailable. This may be a problem with your device, or the Play Store may be down.`: https://github.com/hyochan/react-native-iap/issues/1243#issuecomment-1709854926
+- Buying Android Subscription, getting Item Unavailable Error: https://github.com/hyochan/react-native-iap/issues/618#issuecomment-565736823
+
+IAP:  
+
+Todo: beyond here, I am not sure yet.    
+
 ```
 import { getProducts } from 'react-native-iap'; 
 
@@ -188,92 +329,7 @@ return () => {
 };
 ```
 
-Subscriptions:    
-
-```
-import { getSubscriptions, requestSubscription } from 'react-native-iap';
-
-const subscriptions = await getSubscriptions({ skus: ['product_id'] }); // This step is needed in iOS
-const result = await requestSubscription({ sku: 'product_id' }); // This way is insufficient in Android
-
-// In Android, you actually need to do it this way
-// await requestSubscription({
-//     'product_id',
-//     ...(offerToken && { subscriptionOffers: [{ sku, offerToken }] }),
-// });
-```
-
-`subscriptions`:   
-```
-[
-   {
-      "localizedPrice":"$24.99",
-      "type":"subs",
-      "price":"24.99",
-      "introductoryPricePaymentModeIOS":"",
-      "currency":"USD",
-      "title":"1 month subscription for calls",
-      "introductoryPriceSubscriptionPeriodIOS":"",
-      "introductoryPrice":"",
-      "introductoryPriceAsAmountIOS":"",
-      "description":"bla bla bla",
-      "discounts":[
-         
-      ],
-      "introductoryPriceNumberOfPeriodsIOS":"",
-      "subscriptionPeriodNumberIOS":"1",
-      "countryCode":"USA",
-      "subscriptionPeriodUnitIOS":"MONTH",
-      "productId":"your.product.id",
-      "platform":"ios"
-   }
-]
-```
-
-`result`:   
-```
-{
-      "productId":"your.product.id",
-      "transactionId":"0",
-      "transactionReceipt":"MIAGC…xo/4MAAAAAAAA=",
-      "transactionDate":1749025582877
-}
-```
-
-**More info about the required Offer Token in Android**: https://github.com/hyochan/react-native-iap/issues/2155#issuecomment-1689152125 .    
-You can obtain the Offer Token by `import { useIAP } from 'react-native-iap';` then `const { subscriptions } = useIAP();`.    
-The contents of `subscriptions`:    
-```
-[
-   {
-      "description":"",
-      "name":"the title",
-      "platform":"android",
-      "productId":"xxx.yyy.zzz",
-      "productType":"subs",
-      "subscriptionOfferDetails":[
-         {
-            "basePlanId":"the-base-plan-name",
-            "offerId":null,
-            "offerTags":[
-               
-            ],
-            "offerToken":"Xxxx==",
-            "pricingPhases":{
-               "pricingPhaseList":[
-                  "Array"
-               ]
-            }
-         }
-      ],
-      "title":"the title (xxx.yyy.zzz (unreviewed))"
-   }
-]
-```
-
-#### Things that may go wrong:   
-- Buying Android Subscription, getting `Error: Billing is unavailable. This may be a problem with your device, or the Play Store may be down.`: https://github.com/hyochan/react-native-iap/issues/1243#issuecomment-1709854926
-- Buying Android Subscription, getting Item Unavailable Error: https://github.com/hyochan/react-native-iap/issues/618#issuecomment-565736823
+Note for iOS: https://github.com/hyochan/react-native-iap/blob/main/src/iap.ts#L531
 
 ### "Validate" Receipts
 
