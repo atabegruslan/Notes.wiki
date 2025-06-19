@@ -248,7 +248,7 @@ await requestSubscription({
 
 `result`:  
 ```
-{
+[{
   "autoRenewingAndroid":true,
   "dataAndroid": { // STRINGIFIED
       "orderId":"GPA.3304-5343-1082-12882",
@@ -286,7 +286,7 @@ await requestSubscription({
       "autoRenewing":true,
       "acknowledged":false
   }
-}
+}]
 ```
 
 #### Things that may go wrong:   
@@ -375,6 +375,11 @@ There's also:
 There's also:
 - Sales & Trends > aggregate reports
 - Financial Reports > revenue summaries
+
+### Fees
+
+- https://developer.apple.com/help/app-store-connect/distributing-apps-in-the-european-union/commissions-fees-and-taxes
+- https://support.google.com/googleplay/android-developer/answer/112622?hl=en
 
 ## Another good tutorial of plain IAP and Subscriptions in React Native
 
