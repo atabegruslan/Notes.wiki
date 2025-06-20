@@ -358,7 +358,7 @@ Other resources:
 
 **Android**
 
-- purchaseToken - Obtained when the purchase happens. Use it with the Play Developer API to fetch status (orderId, refund, etc).
+- purchaseToken
 - orderId
 - productId
 - purchaseTime
@@ -368,9 +368,9 @@ There's also:
 
 **iOS**
 
-- transaction_id
-- product_id
-- purchase_date
+- transactionId
+- productId
+- purchaseDate
 
 There's also:
 - Sales & Trends > aggregate reports
