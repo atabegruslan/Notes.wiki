@@ -536,21 +536,18 @@ And don't forget to update:
 
 Google Play Developer support 
 
-- https://support.google.com/googleplay/android-developer/gethelp?visit_id=638130374458737855-1460335542&rd=1&sjid=5078581807697071668-AP# 
 - https://support.google.com/googleplay/android-developer/gethelp
-- googleplay-developer-support@google.com  
+- `googleplay-developer-support@google.com`  
 
 Apple   
 
-https://developer.apple.com
-
-https://appstoreconnect.apple.com 
-
-Login at: https://idmsa.apple.com/appleauth/auth/signin 
-  
-Apple support https://developer.apple.com/contact/topic/select , https://developer.apple.com/support
-
-`devprograms@apple.com`
+- https://developer.apple.com
+- https://appstoreconnect.apple.com 
+- Login at: https://idmsa.apple.com/appleauth/auth/signin 
+- Apple support: 
+  - https://developer.apple.com/contact/topic/select 
+  - https://developer.apple.com/support
+- `devprograms@apple.com`
 
 ---
 
