@@ -310,15 +310,7 @@ https://gist.github.com/atabegruslan/07fc9e556141b7a5e27c7ed7bf8a96c0
 
 ## Payments
 
-- https://medium.com/@subtain.techling/subscription-in-react-native-a-comprehensive-guide-75fa1ec34f95
-- Apple store in app payment: https://developer.apple.com/in-app-purchase
-  - https://developer.apple.com/app-store/subscriptions
-- Google play in app payment
-- https://docs.expo.dev/guides/in-app-purchases
-  - https://www.revenuecat.com/blog/engineering/expo-in-app-purchase-tutorial
-  - https://www.revenuecat.com/docs/getting-started/installation/reactnative
-    - Apple's Store Kit 2: https://developer.apple.com/storekit
-    - Google Play Billing: https://developer.android.com/google/play/billing/integrate
+https://github.com/atabegruslan/Notes/wiki/React-Native-Payments
 
 ## Open Phone's EMail App
 
