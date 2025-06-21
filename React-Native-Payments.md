@@ -340,10 +340,51 @@ Disclaimer: This nominally "validating receipt" step is actually more like a res
 1. `purchaseToken` will be obtained from the mobile app after purchase.  
 2. Need OAuth2 access token from Google service account.   
 3. Checks if the purchase is valid, refunded, etc:   
-- For IAP: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get  
-- For Subscription: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get   
+- For IAP: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get   
+- For Subscription: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get (obsolete)  
+    - https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get 
+
+In short: Create an account on Google Cloud Console first
+
+![](https://github.com/user-attachments/assets/fe68015b-1ff5-4e94-94d3-4843e28ce8c7)
+
+Then generate an JWT:   
+```js
+const jwt = require('jsonwebtoken');
+
+let payload = {
+  iss: GOOGLE_CLOUD_SERVICE_ACCOUNT_CLIENT_EMAIL,
+  scope: 'https://www.googleapis.com/auth/cloud-platform https://www.googleapis.com/auth/pubsub https://www.googleapis.com/auth/androidpublisher',
+  aud: 'https://oauth2.googleapis.com/token'
+};
+let options = {
+  expiresIn: '1h',
+  algorithm: 'RS256',
+  header: {
+    alg: 'RS256',
+    typ: "JWT"
+  }
+};
+let assertionToken = jwt.sign(payload, GOOGLE_CLOUD_SERVICE_ACCOUNT_PRIVATE_KEY, options);
+```
+
+Then use the JWT to obtain an access token:   
+```
+curl --location 'https://oauth2.googleapis.com/token' \
+--header 'Host: oauth2.googleapis.com' \
+--header 'Content-Type: application/x-www-form-urlencoded' \
+--data-urlencode 'grant_type=urn:ietf:params:oauth:grant-type:jwt-bearer' \
+--data-urlencode 'assertion={THAT_ASSERTION_TOKEN}'
+```
+
+Then do the rceipt verification call:   
+```
+curl --location 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{PURCHASE_TOKEN}' \
+--header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
+```
 
 Other resources:
+- Good tutorial: https://www.soliantconsulting.com/blog/google-oauth-2-service-account
 - https://gist.github.com/derrek/763ef95c71491833ae3c1e4acad6785e (maybe ?)
 - https://stackoverflow.com/questions/35127086/android-inapp-purchase-receipt-validation-google-play (maybe ?)
 
@@ -353,6 +394,8 @@ Other resources:
 2. Getting the full purchase data:  
 - https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
 - https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
+
+Good tutorial about how to make JWT: https://www.youtube.com/watch?v=2ywnYVrzWC8
 
 ### Data to keep to confirm/refute disputes later
 
@@ -396,6 +439,8 @@ There's also:
 - https://github.com/RevenueCat/react-native-purchases
 - https://www.revenuecat.com/blog/engineering/ios-in-app-subscription-tutorial-with-storekit-2-and-swift
 - https://www.revenuecat.com/docs/getting-started/entitlements/android-products
+- https://www.revenuecat.com/blog/engineering/expo-in-app-purchase-tutorial
+  - https://www.revenuecat.com/docs/getting-started/installation/reactnative
 
 # FAQ
 
@@ -544,6 +589,9 @@ More info:
 
 ## iOS
 
+- https://developer.apple.com/storekit
 - https://developer.apple.com/videos/play/wwdc2021/10114
 - https://developer.apple.com/help/app-store-connect/offer-promo-codes/request-and-manage-promo-codes
+- https://developer.apple.com/in-app-purchase
+- https://developer.apple.com/app-store/subscriptions
 
