@@ -22,11 +22,13 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 - https://youtu.be/1fQuGLHxWks?si=35V2xLvaugwXMN0U 
 - https://docs.expo.dev/build/internal-distribution
-- https://docs.expo.dev/build-reference/apk
+- How to generate `apk` instead of `aab`: https://docs.expo.dev/build-reference/apk
+- Nowadays Google Play Console only accepts `aab`: https://support.google.com/googleplay/android-developer/answer/2481797
 
 ## Others
 
 - https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device#Connect-real-devices-to-your-Mac
+- https://www.codecademy.com/article/ios-how-to-push-your-app-to-app-store-connect
 
 # Android
 
@@ -43,4 +45,8 @@ Then transfer `{project}/android/app/build/outputs/apk/release/app-release.apk` 
 
 ## Others
 
+- Build locally instead of on Expo Cloud: https://docs.expo.dev/build-reference/local-builds
 - https://docs.expo.dev/build-reference/apk
+- Distribution via Firebase: https://medium.com/one-thing-i-learned-today/perfect-guide-for-releasing-your-react-native-ios-and-android-app-using-firebase-app-distribution-7107f98ca122
+- https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
+
