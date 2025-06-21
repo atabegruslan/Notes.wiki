@@ -346,6 +346,8 @@ Disclaimer: This nominally "validating receipt" step is actually more like a res
 
 In short: Create an account on Google Cloud Console first
 
+![](https://github.com/user-attachments/assets/bade84e7-4671-4679-984a-e79cfde73c24)
+
 ![](https://github.com/user-attachments/assets/fe68015b-1ff5-4e94-94d3-4843e28ce8c7)
 
 Then generate an JWT:   
