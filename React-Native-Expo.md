@@ -529,7 +529,9 @@ And don't forget to update:
 Google Play Developer support 
 
 - https://support.google.com/googleplay/android-developer/gethelp
+  - https://support.google.com/googleplay/android-developer/#topic=3450769
 - `googleplay-developer-support@google.com`  
+- https://developer.android.com/support.html
 
 Apple   
 
@@ -540,6 +542,7 @@ Apple
   - https://developer.apple.com/contact/topic/select 
   - https://developer.apple.com/support
 - `devprograms@apple.com`
+- https://developer.apple.com/forums
 
 ---
 
