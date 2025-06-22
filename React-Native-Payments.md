@@ -392,12 +392,58 @@ Other resources:
 
 **App Store Server API** 
 
-1. Use Private key (.p8) , Key ID & Issuer ID to obtain JWT.   
+Begin by following: 
+- https://developer.apple.com/documentation/appstoreserverapi/generating-json-web-tokens-for-api-requests
+  - https://developer.apple.com/documentation/appstoreconnectapi/creating-api-keys-for-app-store-connect-api
+
+![](https://github.com/user-attachments/assets/5b3d1c2b-def2-4a9a-a9d2-eb6332677bc6)
+
+![](https://github.com/user-attachments/assets/bc62baab-a7b5-4d27-9fdd-bc0f56ef8331)
+
+1. Use Private key (.p8) , Key ID & Issuer ID to obtain JWT:   
+
+```js
+let payload = {
+  iss: APP_STORE_CONNECT_API_ISSUER_ID,
+  aud: "appstoreconnect-v1",
+  bid: "your.bundle.id"
+};
+const options = {
+  expiresIn: '1h',
+  algorithm: 'ES256',
+  header: {
+      alg: "ES256",
+      kid: APP_STORE_CONNECT_API_KEY_ID,
+      typ: "JWT"
+  }
+};
+let jwtToken = jwt.sign(payload, APP_STORE_CONNECT_API_PRIVATE_KEY, options);
+```
+ 
 2. Getting the full purchase data:  
+
 - https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
+- https://developer.apple.com/documentation/appstoreserverapi/get-transaction-history-v1 (obsolete)
 - https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
 
+```js
+let verifyReceiptCallConfigs = {
+    method: 'get',
+    url: `https://api.storekit-sandbox.itunes.apple.com/inApps/v1/transactions/${transactionId}`,
+    // url: `https://api.storekit.itunes.apple.com/inApps/v1/transactions/${transactionId}`,
+    headers: { 
+        'Authorization': `Bearer ${jwtToken}`
+    }
+};
+let verifyReceiptCallResponse = await axios.request(verifyReceiptCallConfigs);
+```
+
 Good tutorial about how to make JWT: https://www.youtube.com/watch?v=2ywnYVrzWC8
+
+Other resources:
+- https://developer.apple.com/documentation/appstoreserverapi/simplifying-your-implementation-by-using-the-app-store-server-library
+- https://www.youtube.com/watch?v=xxFWDwIO0Ww
+- https://www.youtube.com/watch?v=lzQB0FFnxoQ
 
 ### Data to keep to confirm/refute disputes later
 
