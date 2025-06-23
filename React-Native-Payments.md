@@ -385,6 +385,16 @@ curl --location 'https://androidpublisher.googleapis.com/androidpublisher/v3/app
 --header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
 ```
 
+Note: If you ever see an error response like:
+
+![](https://github.com/user-attachments/assets/b9ddbba5-27e2-430b-ad25-b2d36bcb7c55)
+
+Then just follow that link, enable the API
+
+![](https://github.com/user-attachments/assets/2a59359c-d3d9-43b6-a385-618e5928d59c)
+
+Then wait a few minutes, then try again.
+
 Other resources:
 - Good tutorial: https://www.soliantconsulting.com/blog/google-oauth-2-service-account
 - https://gist.github.com/derrek/763ef95c71491833ae3c1e4acad6785e (maybe ?)
