@@ -136,6 +136,10 @@ Awesome tutorial:
     - https://docs.expo.dev/push-notifications/push-notifications-setup/#add-a-minimal-working-example
     - https://github.com/betomoedano/expo-notifications-app
 
+PS: If you changed Private Key and you need to set a new private key. You can delete the old key and then add a new one.
+
+To delete existing key: `eas credentials`. Navigate thru the prompts, select `Google Service Account`. Keep navigating and find `Delete a Google Service Account Key`
+
 For backend:
 - https://github.com/expo/expo-server-sdk-node
 
