@@ -34,7 +34,7 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 ## Easiest way
 
-Build by
+Build apk
 
 ```
 cd android 
@@ -42,6 +42,17 @@ cd android
 ```
 
 Then transfer `{project}/android/app/build/outputs/apk/release/app-release.apk` onto your Android Phone.
+
+Build aab
+
+```
+cd android 
+./gradlew app:bundleRelease
+```
+
+Then upload `{project}/android/app/build/outputs/bundle/release/app-release.aab` onto Google Play Console.
+
+Ref: https://docs.expo.dev/guides/local-app-production/
 
 ## Others
 
