@@ -341,14 +341,21 @@ Disclaimer: This nominally "validating receipt" step is actually more like a res
 2. Need OAuth2 access token from Google service account.   
 3. Checks if the purchase is valid, refunded, etc:   
 - For IAP: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.products/get   
-- For Subscription: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get (obsolete)  
-    - https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get 
+- For Subscription: ~~https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/get (obsolete)~~  
+    - ~~https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get~~ 
+    - https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptions/acknowledge
 
-In short: Create an account on Google Cloud Console first
+Create an account on Google Cloud Console first
 
 ![](https://github.com/user-attachments/assets/bade84e7-4671-4679-984a-e79cfde73c24)
 
 ![](https://github.com/user-attachments/assets/fe68015b-1ff5-4e94-94d3-4843e28ce8c7)
+
+You also need to add your service account into your Google Play:
+
+![](https://github.com/user-attachments/assets/168ebafa-9910-4de5-aaa1-80d94ed9b3d0)
+
+Then for it, click "Manage->", under the Account Permissions tab (NOT App Permissions tab), give it all the Financial permissions. Then wait a day or 2 for the changes to propagate through Google's system.
 
 Then generate an JWT:   
 ```js
@@ -379,9 +386,10 @@ curl --location 'https://oauth2.googleapis.com/token' \
 --data-urlencode 'assertion={THAT_ASSERTION_TOKEN}'
 ```
 
-Then do the rceipt verification call:   
+Then do the receipt verification call:   
 ```
-curl --location 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{PURCHASE_TOKEN}' \
+curl --location 
+'POST https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptions/{subscriptionId}/tokens/{PURCHASE_TOKEN}:acknowledge' \
 --header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
 ```
 
@@ -446,6 +454,15 @@ let verifyReceiptCallConfigs = {
     }
 };
 let verifyReceiptCallResponse = await axios.request(verifyReceiptCallConfigs);
+```
+
+Important note: If you use StoreKit testing, you will get a "0" for `transactionId`. So you should use Sandbox testing, in order to get a proper `transactionId`. 
+
+And then you can get a response like:
+```
+{
+    "signedTransactionInfo": "eyJhb…”
+}
 ```
 
 Good tutorial about how to make JWT: https://www.youtube.com/watch?v=2ywnYVrzWC8
