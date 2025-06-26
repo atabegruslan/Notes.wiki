@@ -550,6 +550,11 @@ Apple
 https://developer.apple.com/support/technical
 - https://developer.apple.com/forums
 
+Expo:
+
+- https://expo.dev/contact
+- https://expo.dev/support
+
 ---
 
 # Theory
