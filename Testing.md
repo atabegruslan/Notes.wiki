@@ -52,7 +52,9 @@ cd android
 
 Then upload `{project}/android/app/build/outputs/bundle/release/app-release.aab` onto Google Play Console.
 
-Ref: https://docs.expo.dev/guides/local-app-production/
+Ref: 
+- https://docs.expo.dev/guides/local-app-production
+- https://developer.android.com/studio/publish/app-signing
 
 ## Others
 
