@@ -546,6 +546,8 @@ Apple
   - https://developer.apple.com/contact/topic/select 
   - https://developer.apple.com/support
 - `devprograms@apple.com`
+- https://feedbackassistant.apple.com
+https://developer.apple.com/support/technical
 - https://developer.apple.com/forums
 
 ---
