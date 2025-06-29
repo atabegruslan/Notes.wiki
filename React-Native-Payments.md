@@ -331,11 +331,11 @@ return () => {
 
 Note for iOS: https://github.com/hyochan/react-native-iap/blob/main/src/iap.ts#L531
 
-### "Validate" Receipts
-
-Disclaimer: This nominally "validating receipt" step is actually more like a results retrieval step.
+### Validate Receipts
 
 **Google Play Developer API**
+
+If you don't do this step, Google will cancel the purchase after a while.
 
 1. `purchaseToken` will be obtained from the mobile app after purchase.  
 2. Need OAuth2 access token from Google service account.   
@@ -391,6 +391,39 @@ Then do the receipt verification call:
 curl --location 
 'POST https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptions/{subscriptionId}/tokens/{PURCHASE_TOKEN}:acknowledge' \
 --header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
+```
+
+You get something like:
+```
+{
+    "kind": "androidpublisher#subscriptionPurchaseV2",
+    "startTime": "2025-06-26T07:56:34.121Z",
+    "regionCode": “US”,
+    "subscriptionState": "SUBSCRIPTION_STATE_EXPIRED",
+    "latestOrderId": "GPA.1111-2222-3333-44444”,
+    "canceledStateContext": {
+        "systemInitiatedCancellation": {}
+    },
+    "testPurchase": {},
+    "acknowledgementState": "ACKNOWLEDGEMENT_STATE_PENDING",
+    "lineItems": [
+        {
+            "productId": “your.product.id”,
+            "expiryTime": "2025-06-26T08:01:34.992Z",
+            "autoRenewingPlan": {
+                "recurringPrice": {
+                    "currencyCode": “USD”,
+                    "units": "42”,
+                    "nanos": 420000000
+                }
+            },
+            "offerDetails": {
+                "basePlanId": “your-base-plan-id”
+            },
+            "latestSuccessfulOrderId": "GPA.1111-2222-3333-44444"
+        }
+    ]
+}
 ```
 
 Note: If you ever see an error response like:
