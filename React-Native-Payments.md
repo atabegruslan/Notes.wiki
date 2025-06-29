@@ -388,12 +388,51 @@ curl --location 'https://oauth2.googleapis.com/token' \
 
 Then do the receipt verification call:   
 ```
-curl --location 
-'POST https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptions/{subscriptionId}/tokens/{PURCHASE_TOKEN}:acknowledge' \
+curl --location --request POST 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptions/{subscriptionId}/tokens/{purchaseToken}:acknowledge' \
 --header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
 ```
 
-You get something like:
+will get you "204 No Content". Then generate another assertion token and obtain another access token first. Then:
+
+```
+curl --location 'https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}' \
+--header 'Authorization: Bearer {THAT_ACCESS_TOKEN}'
+```
+
+will get you either this in a success scenario
+
+```
+{
+    "kind": "androidpublisher#subscriptionPurchaseV2",
+    "startTime": "2025-06-29T03:18:44.779Z",
+    "regionCode": "US",
+    "subscriptionState": "SUBSCRIPTION_STATE_ACTIVE",
+    "latestOrderId": "GPA.111-222-333-4444",
+    "testPurchase": {},
+    "acknowledgementState": "ACKNOWLEDGEMENT_STATE_ACKNOWLEDGED",
+    "lineItems": [
+        {
+            "productId": "your.product.id",
+            "expiryTime": "2025-06-29T03:23:44.201Z",
+            "autoRenewingPlan": {
+                "autoRenewEnabled": true,
+                "recurringPrice": {
+                    "currencyCode": "USD",
+                    "units": "42",
+                    "nanos": 420000000
+                }
+            },
+            "offerDetails": {
+                "basePlanId": "your-base-plan-id"
+            },
+            "latestSuccessfulOrderId": "GPA.111-222-333-4444"
+        }
+    ]
+}
+```
+
+or this in a failure scenario
+
 ```
 {
     "kind": "androidpublisher#subscriptionPurchaseV2",
