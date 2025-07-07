@@ -30,10 +30,6 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 - Internal Distribution Builds are more for alpha testing (internal testing), while iOS TestFlight and Google Play Beta are for both internal (alpha) and external (beta) testing.
 - iOS TestFlight are limited to 1 active build (ie: testers can only focus on testing 1 version at a time). It can accomodate for 100 internal testers and 10000 external testers via public link.
 
-## Others
-
-- https://www.codecademy.com/article/ios-how-to-push-your-app-to-app-store-connect
-
 # Android
 
 ## Easiest way
