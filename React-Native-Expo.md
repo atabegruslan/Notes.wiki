@@ -447,6 +447,13 @@ So:
 - https://stackoverflow.com/a/52661591
 - https://www.kodeco.com/10868372-testflight-tutorial-ios-beta-testing
 
+#### The testing part
+
+Alpha testing = internal testing.  
+Beta testing = external testing.  
+
+In both iOS and Android. Beta testing isn't required. If you are confident enough, you can just go straight to releasing it.
+
 ### Update
 
 `app.json`
