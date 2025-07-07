@@ -389,7 +389,10 @@ Google Play Console don't accept `.apk` anymore
 **Different ways:** https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds 
 
 - `eas build --platform ios [--profile preview2]` and `eas submit -p ios --latest` with EAS (expo.dev): https://www.notjust.dev/blog/2022-03-29-how-to-publish-expo-react-native-app-to-apple-app-store
-- Archive, and then upload with xCode: https://www.codecademy.com/article/ios-how-to-push-your-app-to-app-store-connect
+- Archive, and then upload with xCode: 
+  - https://www.codecademy.com/article/ios-how-to-push-your-app-to-app-store-connect
+  - https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
+  - https://www.youtube.com/watch?v=bz_KJdXylh0
 - In CLI, build `.xacrhive` files (`eas build -p ios [--profile preview2] [--local]`), and then upload with xCode (xCode > organizer window > click upload to testflight): https://developer.apple.com/documentation/xcode/distributing-your-app-for-beta-testing-and-releases
 - `xcrun altool`: https://help.apple.com/asc/appsaltool
 - Transporter app: Need to get it from Apple App Store 
@@ -523,6 +526,26 @@ And don't forget to update:
 - `ios/{appname}/Info.plist`'s `CFBundleVersion` and `CFBundleShortVersionString`:
   - `CFBundleVersion` corresponds to `app.json`'s iOS `buildNumber`
   - `CFBundleShortVersionString` corresponds to `app.json`'s `version`
+
+The app version number is shown in the App Store after an app is released, but the build version number is not; it is only visible to TestFlight Beta testers who are invited to test your app and in App Store Connect.   
+
+**AppStoreConnect's other version number**
+
+![](https://github.com/user-attachments/assets/d63fafdd-9f4c-482f-94cd-c28fb3c75c51)
+
+The version number 0.01 was set by the development team during the app creation process (xCode > General > Identity > Version). It is not a number that Apple assigned. 
+
+![](https://github.com/user-attachments/assets/2e38462f-1e43-4875-a5ec-ccf56317b118)
+
+To change it:
+- Either release the app ( click on your iOS submission. Once you do this, if you scroll down, there will be a version section where you can update the number ) on the App Store
+- Or select the “cancel this release” link found in the blue highlighted text directly under “iOS App Version 0.01.”
+
+After cancelling the release, you'll see:
+
+![](https://github.com/user-attachments/assets/1b2a3eb5-57ae-449d-b576-7dc2784d121c)
+
+You can also create a new version: https://developer.apple.com/help/app-store-connect/update-your-app/create-a-new-version
 
 ### Others
 
