@@ -447,10 +447,6 @@ So:
 - https://stackoverflow.com/a/52661591
 - https://www.kodeco.com/10868372-testflight-tutorial-ios-beta-testing
 
-### Local builds
-
-https://docs.expo.dev/build-reference/local-builds
-
 ### Update
 
 `app.json`
