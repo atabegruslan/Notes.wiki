@@ -548,7 +548,11 @@ After cancelling the release, you'll see:
 
 ![](https://github.com/user-attachments/assets/1b2a3eb5-57ae-449d-b576-7dc2784d121c)
 
-You can also create a new version: https://developer.apple.com/help/app-store-connect/update-your-app/create-a-new-version
+Also, after your app is already in store, and then you want to update it with a new build, you'll have to create a new version, and this is another time when that version has to increment. https://developer.apple.com/help/app-store-connect/update-your-app/create-a-new-version
+
+![](https://github.com/user-attachments/assets/f0a1d9c7-78ea-4e04-b59e-7e45770b5578)
+
+After that, you will have to fill the form, include your latest build, submit to review, just like before.
 
 ### Others
 
