@@ -143,6 +143,20 @@ To delete existing key: `eas credentials`. Navigate thru the prompts, select `Go
 For backend:
 - https://github.com/expo/expo-server-sdk-node
 
+Icon:
+
+The notification icon is tricky, and various solutions are all over the internet. But just do this (2025 solution):
+
+```
+    "notification": {
+      "icon": "./assets/images/icon-notif.png",
+      "color": "#000000"
+    },
+```
+
+- Have the above in `app.json`, same level/nest as "android" and "ios".
+- 96x96 png, white content and transparent background.
+
 Tools:
 - https://expo.dev/notifications
 
