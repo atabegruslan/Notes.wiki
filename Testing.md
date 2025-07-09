@@ -89,6 +89,6 @@ Disclaimer: I never used those ways, because Firebase is much easier
 
 - https://medium.com/one-thing-i-learned-today/perfect-guide-for-releasing-your-react-native-ios-and-android-app-using-firebase-app-distribution-7107f98ca122
 - https://firebase.google.com/docs/app-distribution/create-invite-links
--- With invite links, tester just need to keep checking/refreshing `https://appdistribution.firebase.google.com/accept/{some number code}` in order to see the newest updated builds
+  - With invite links, tester just need to keep checking/refreshing `https://appdistribution.firebase.google.com/accept/{some number code}` in order to see the newest updated builds
 
 
