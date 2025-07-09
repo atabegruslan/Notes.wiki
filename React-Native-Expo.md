@@ -398,6 +398,18 @@ Google Play Console don't accept `.apk` anymore
 
 ![](https://github.com/user-attachments/assets/e77a490e-1bbd-46b7-b88d-47150f36cf19)
 
+**Closed Testing**
+
+If you have a personal account type, then you need to go through Closed Testing before your app can hit Play Store.
+
+<img width="744" alt="" src="https://github.com/user-attachments/assets/9893705e-224f-4fbb-be89-57333443c468" />
+
+https://support.google.com/googleplay/android-developer/answer/14151465?hl=en-GB
+
+That means, you need to add 12 testers into: `Left side > Closed Testing > click into my testing track > Testers tab > Email lists` and keep them there for 14 days.
+
+![](https://github.com/user-attachments/assets/060fd496-7ccd-4556-a7f9-55a12f8cf25d)
+
 ### Test publish - iOS
 
 **Different ways:** https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds 
@@ -436,6 +448,10 @@ After agreeing
 - Invite external testers
 
 ![](https://github.com/user-attachments/assets/4584f5db-2bfc-4cbc-bc35-0aa3a9bcd6bf)
+
+The shared link for external testers is here:
+
+![](https://github.com/user-attachments/assets/b8f487b9-3fde-4d4a-9a26-e5c36e39b2a3)
 
 Giving Screenshots
 
@@ -590,6 +606,7 @@ Apple
   - https://developer.apple.com/contact/topic/select 
   - https://developer.apple.com/support
 - `devprograms@apple.com`
+- `asia.dev@apple.com`
 - https://feedbackassistant.apple.com
 https://developer.apple.com/support/technical
 - https://developer.apple.com/forums
