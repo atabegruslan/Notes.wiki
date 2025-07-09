@@ -439,7 +439,7 @@ After agreeing
 
 ![](https://github.com/user-attachments/assets/21451abc-a0d6-440e-93ab-170932cf70c5)
 
-**Once you publish a build to App Store Connect's TestFlight:**
+#### Once you publish a build to App Store Connect's TestFlight:
 
 - Invite internal testers
 - Submit for Review
