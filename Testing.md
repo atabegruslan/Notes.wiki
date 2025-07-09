@@ -18,6 +18,10 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 ![](https://github.com/user-attachments/assets/0b39ae27-03c4-448e-952c-ebc2c4520dd8)
 
+### TestFlight for Externals
+
+https://github.com/atabegruslan/Notes/wiki/React-Native-Expo#once-you-publish-a-build-to-app-store-connects-testflight
+
 ## Internal Distribution Build 
 
 - https://www.youtube.com/watch?v=1fQuGLHxWks 
