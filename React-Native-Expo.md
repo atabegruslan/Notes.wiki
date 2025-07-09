@@ -453,6 +453,8 @@ The shared link for external testers is here:
 
 ![](https://github.com/user-attachments/assets/b8f487b9-3fde-4d4a-9a26-e5c36e39b2a3)
 
+You should regularly refresh that shared link. If a new build has been uploaded, a "Update" button will appear.
+
 Giving Screenshots
 
 What screenshot dimensions App Store Connect needs for review
