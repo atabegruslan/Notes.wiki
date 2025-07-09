@@ -67,7 +67,17 @@ Ref:
 
 (Todo complete)
 
-## Others
+## Other ways to share to testers
+
+![](https://github.com/user-attachments/assets/3a752d03-5b15-4bf9-a38e-195299169cad)
+
+<img width="1329" alt="" src="https://github.com/user-attachments/assets/ebf8876c-5d0c-4c2b-b128-430d030cc8ce" />
+
+<img width="1067" alt="" src="https://github.com/user-attachments/assets/9f09780a-3a56-42fd-9f41-99298792509f" />
+
+Disclaimer: I never used those ways, because Firebase is much easier
+
+## Others relevant docs
 
 - https://docs.expo.dev/build-reference/apk
 
@@ -75,5 +85,6 @@ Ref:
 
 - https://medium.com/one-thing-i-learned-today/perfect-guide-for-releasing-your-react-native-ios-and-android-app-using-firebase-app-distribution-7107f98ca122
 - https://firebase.google.com/docs/app-distribution/create-invite-links
+-- With invite links, tester just need to keep checking/refreshing `https://appdistribution.firebase.google.com/accept/{some number code}` in order to see the newest updated builds
 
 
