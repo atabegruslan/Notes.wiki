@@ -609,6 +609,7 @@ Apple
   - https://developer.apple.com/support
 - `devprograms@apple.com`
 - `asia.dev@apple.com`
+- `eurodev@apple.com`
 - https://feedbackassistant.apple.com
 https://developer.apple.com/support/technical
 - https://developer.apple.com/forums
