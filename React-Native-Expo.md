@@ -116,7 +116,7 @@ Android Emulator typically needs 16GB RAM & 16GB disk space. Though 8GB of RAM c
 References
 - Common iOS emulator problem: https://github.com/expo/expo/issues/21727#issuecomment-1471621054  
 - If you have an older version of Mac, then you'll probably need an older version of `xCode`: https://developer.apple.com/download/all/ . Also see this for reference: https://developer.apple.com/support/xcode    
-- As of 2024, xCode 16 is buggy: https://www.reddit.com/r/iOSProgramming/comments/1flfm36/xcode_16_is_buggy_a_tragic_tale_of_regret_and/?rdt=39591
+- ~~As of 2024, xCode 16 is buggy: https://www.reddit.com/r/iOSProgramming/comments/1flfm36/xcode_16_is_buggy_a_tragic_tale_of_regret_and/?rdt=39591~~
 
 # Common things
 
@@ -330,29 +330,9 @@ https://gist.github.com/atabegruslan/07fc9e556141b7a5e27c7ed7bf8a96c0
 
 https://github.com/atabegruslan/Notes/wiki/React-Native-Payments
 
-## Open Phone's EMail App
+## Open Phone's Email App
 
-```
-import { SUPPORT_EMAIL } from '@/constants/Config';
-import { Linking } from 'react-native';
-
-export default function App() 
-{
-  const handleOpenEmail = () => {
-
-    const email = `mailto:${SUPPORT_EMAIL}?subject=User query&body=Hello team,`;
-    Linking.openURL( encodeURI(email) );
-  };
-
-  return (
-    <View style={styles.container}>
-      <Stack marginT-40>
-        <Button
-          onPress={handleOpenEmail}
-        >
-          {SUPPORT_EMAIL}
-        </Button>
-```
+https://gist.github.com/atabegruslan/0aa755192f7db9c940feee12187255ee
 
 ## Publish
 
