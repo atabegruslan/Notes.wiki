@@ -513,8 +513,13 @@ let jwtToken = jwt.sign(payload, APP_STORE_CONNECT_API_PRIVATE_KEY, options);
 2. Getting the full purchase data:  
 
 - https://developer.apple.com/documentation/appstorereceipts/verifyreceipt (obsolete)
-- https://developer.apple.com/documentation/appstoreserverapi/get-transaction-history-v1 (obsolete)
-- https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info 
+  - Best answer to how to deal with that deprecation: https://stackoverflow.com/a/76461934/21917494
+    - https://developer.apple.com/documentation/appstorereceipts/validating_receipts_on_the_device option is for native Swift code only
+    - https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info is an API Endpoint, which is suitable for non-native code.
+    - Notifications is also an option ( https://developer.apple.com/documentation/appstoreservernotifications , https://developer.apple.com/documentation/appstoreservernotifications/app-store-server-notifications-v2 )
+    - Maybe another way (haven't tried): https://developer.apple.com/documentation/appstoreserverapi/simplifying-your-implementation-by-using-the-app-store-server-library
+
+PS: https://developer.apple.com/documentation/appstoreserverapi/get-transaction-history-v1 is also obsolete, use https://developer.apple.com/documentation/appstoreserverapi/get-transaction-info instead
 
 ```js
 let verifyReceiptCallConfigs = {
@@ -537,10 +542,13 @@ And then you can get a response like:
 }
 ```
 
-Good tutorial about how to make JWT: https://www.youtube.com/watch?v=2ywnYVrzWC8
+Once you get the Apple-signed transaction and subscription information for your customer, you're all done!
+
+Good tutorial about how to make JWT: https://www.youtube.com/watch?v=2ywnYVrzWC8     
+Reference about how to make JWT: https://developer.apple.com/documentation/appstoreserverapi/creating-api-keys-to-authorize-api-requests   
 
 Other resources:
-- https://developer.apple.com/documentation/appstoreserverapi/simplifying-your-implementation-by-using-the-app-store-server-library
+- https://www.youtube.com/watch?v=Ip51kz7LjK4 (Very Good)
 - https://www.youtube.com/watch?v=xxFWDwIO0Ww
 - https://www.youtube.com/watch?v=lzQB0FFnxoQ
 
@@ -565,6 +573,63 @@ There's also:
 There's also:
 - Sales & Trends > aggregate reports
 - Financial Reports > revenue summaries
+
+### Check whether subsequent auto-renewing subscriptions succeeded
+
+**Android**
+
+From Google Support:
+
+> You can verify your users' subscription statuses in several ways. The https://developer.android.com/reference/com/android/billingclient/api/BillingClient#queryPurchasesAsync(com.android.billingclient.api.QueryPurchasesParams,com.android.billingclient.api.PurchasesResponseListener) method via the Billing Client returns all active subscriptions. You can also use https://developer.android.com/google/play/billing/rtdn-reference#sub to be alerted of any changes in a subscription's status. Additionally, you can check the status using https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2/get#http-request . Note that the `purchaseToken` for each subscription remains the same upon renewal.
+
+Also: https://discord.com/channels/178391822186315777/1388714085389959329
+
+> Technically it's just called a "token", and it's defined as "The token provided to the user's device when the subscription was purchased.". It does give you a way to look up the latest order ID for the subscription, so I guess an "order" would be the user spending money to renew the subscription.
+
+See also: https://developers.google.com/android-publisher/api-ref/rest/v3/purchases.subscriptionsv2#subscriptionstate
+
+So, just call this again: `GET https://androidpublisher.googleapis.com/androidpublisher/v3/applications/{packageName}/purchases/subscriptionsv2/tokens/{purchaseToken}`
+
+The other option is to use some kind of webhook/notifications:   
+- Pub/Sub
+- https://developer.android.com/google/play/billing/rtdn-reference
+
+**iOS**
+
+Call the Subscriptions Status API:   
+- https://www.youtube.com/watch?v=Ip51kz7LjK4&t=480s
+- https://developer.apple.com/documentation/appstoreserverapi/get-all-subscription-statuses
+
+So just call `GET https://api.storekit.itunes.apple.com/inApps/v1/subscriptions/{originalTransactionId}`
+
+The other option is to use App Store Server Notification:   
+- https://www.youtube.com/watch?v=Ip51kz7LjK4&t=1345s , `DID_RENEW`
+
+Another good informational tutorial: https://www.youtube.com/watch?v=Z1N4ar9nfR4
+
+Maybe another possible option (I haven't tried): `getAvailablePurchases (onlyIncludeActiveItems)` https://github.com/hyochan/react-native-iap/issues/2631#issuecomment-1847843095
+
+### Cancellation
+
+![](https://github.com/user-attachments/assets/7465dbfa-db43-40cb-b2ab-d15bdf9b9297)
+
+https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-a-user-cancel-a-subscription-in-my-app
+
+**Android**
+
+How to cancel: https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid
+
+Webhook that fires when cancellation happens: https://developer.android.com/google/play/billing/rtdn-reference
+
+**iOS**
+
+How to cancel: https://www.youtube.com/shorts/VhEVpWFWG48
+
+Webhook that fires when cancellation happens: https://developer.apple.com/documentation/appstoreservernotifications 
+
+More info: 
+- https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
+- https://developer.apple.com/forums/thread/85636 (unsure ?)
 
 ### Fees
 
@@ -700,28 +765,6 @@ Ensure your info is setup here:
 https://appstoreconnect.apple.com > "Agreements, Tax & Banking"   
 
 More info: https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments   
-
-## Cancellation
-
-![](https://github.com/user-attachments/assets/7465dbfa-db43-40cb-b2ab-d15bdf9b9297)
-
-https://github.com/hyochan/react-native-iap/blob/main/docs/docs/faq.mdx#how-can-a-user-cancel-a-subscription-in-my-app
-
-### Android
-
-How to cancel: https://support.google.com/googleplay/answer/7018481?hl=en&co=GENIE.Platform%3DAndroid
-
-Webhook that fires when cancellation happens: https://developer.android.com/google/play/billing/rtdn-reference
-
-### iOS
-
-How to cancel: https://www.youtube.com/shorts/VhEVpWFWG48
-
-Webhook that fires when cancellation happens: https://developer.apple.com/documentation/appstoreservernotifications 
-
-More info: 
-- https://developer.apple.com/help/app-store-connect/manage-subscriptions/enable-billing-grace-period-for-auto-renewable-subscriptions
-- https://developer.apple.com/forums/thread/85636 (unsure ?)
 
 ---
 
