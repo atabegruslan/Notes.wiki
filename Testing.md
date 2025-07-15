@@ -2,6 +2,10 @@
 
 ## TestFlight  
 
+### TestFlight for Internals
+
+**After you uploaded your latest build, you can invite internal testers**
+
 https://www.youtube.com/watch?v=ZUeLAMzi-oY 
 
 1. Setup Login to AppStore with your Apple ID
@@ -20,7 +24,13 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 ### TestFlight for Externals
 
-https://github.com/atabegruslan/Notes/wiki/React-Native-Expo#once-you-publish-a-build-to-app-store-connects-testflight
+**After you filled out all the questions and submitted your latest build for review. After a day or so, you can invite external testers**
+
+The shared link for external testers is here:
+
+![](https://github.com/user-attachments/assets/b8f487b9-3fde-4d4a-9a26-e5c36e39b2a3)
+
+You should regularly refresh that shared link. If a new build has been uploaded, a "Update" button will appear.
 
 ## Internal Distribution Build 
 
@@ -69,7 +79,27 @@ Ref:
 
 - 12 Testers
 
-(Todo complete)
+Firstly, add your external testers in Testing > {Type} Testing > Manage Your Testing Track > Testers tab > Email list
+
+<img width="938" height="714" alt="1" src="https://github.com/user-attachments/assets/0286766e-ffde-4f3f-8e8c-a6daf00cd82a" />
+
+Copy the "Join on the Web" link. It should be: `https://play.google.com/apps/testing/your.package.name`
+
+You should also have things set up like this:
+
+<img width="4105" height="1264" alt="Screenshot 2025-07-15 at 20 42 58-imageonline co-merged" src="https://github.com/user-attachments/assets/f2f2fcab-c22e-4a13-ac02-2a9e286aa5f4" />
+
+Also ensure testers' Android phone's Play Store app and Chrome are signed in with the same email address as the one added into testers email list.
+
+Now paste the link into Android phone's Chrome, accept to be a tester, and the tester will be eventually led into Play Store, where he can download the app.
+
+Also note, make to have your country settings correct, on both Google Play Console and for Play Store's account:
+
+<img width="4087" height="1691" alt="2" src="https://github.com/user-attachments/assets/db8cbb9d-6059-4be2-9834-89aab627ceea" />
+
+Other notes:
+
+<img width="902" height="742" alt="3" src="https://github.com/user-attachments/assets/e7e3a31d-ce88-40fb-bd24-22d845efbf0d" />
 
 ## Other ways to share to testers
 
