@@ -388,7 +388,7 @@ Advice: Use 'npx expo install --check' to review and upgrade your dependencies.
 
 If you are just using HTTPS REST API, Websockets and/or WebRTC, then just tick the standard option.
 
-### Test publish - Android
+### Publishing - Android
 
 - https://www.youtube.com/watch?v=oBWBDaqNuws&t=1354s
 
@@ -410,7 +410,7 @@ That means, you need to add 12 testers into: `Left side > Closed Testing > click
 
 ![](https://github.com/user-attachments/assets/060fd496-7ccd-4556-a7f9-55a12f8cf25d)
 
-### Test publish - iOS
+### Publishing - iOS
 
 **Different ways:** https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds 
 
@@ -439,23 +439,7 @@ After agreeing
 
 ![](https://github.com/user-attachments/assets/21451abc-a0d6-440e-93ab-170932cf70c5)
 
-#### Once you publish a build to App Store Connect's TestFlight:
-
-- Invite internal testers
-- Submit for Review
-  - Give info such as Privacy and Contact Info and Screenshots,
-  - Select a build (ie: version) from TestFlight,
-- Invite external testers
-
-![](https://github.com/user-attachments/assets/4584f5db-2bfc-4cbc-bc35-0aa3a9bcd6bf)
-
-The shared link for external testers is here:
-
-![](https://github.com/user-attachments/assets/b8f487b9-3fde-4d4a-9a26-e5c36e39b2a3)
-
-You should regularly refresh that shared link. If a new build has been uploaded, a "Update" button will appear.
-
-Giving Screenshots
+**Filling questionaire for review > Giving Screenshots**
 
 What screenshot dimensions App Store Connect needs for review
 
@@ -479,10 +463,12 @@ So:
 - https://stackoverflow.com/a/52661591
 - https://www.kodeco.com/10868372-testflight-tutorial-ios-beta-testing
 
-#### The testing part
+**Testing**
 
 Alpha testing = internal testing.  
 Beta testing = external testing.  
+
+https://github.com/atabegruslan/Notes/wiki/Testing
 
 In both iOS and Android. Beta testing isn't required. If you are confident enough, you can just go straight to releasing it.
 
