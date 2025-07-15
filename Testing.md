@@ -99,6 +99,8 @@ Other notes:
 
 ![](https://github.com/user-attachments/assets/e7e3a31d-ce88-40fb-bd24-22d845efbf0d)
 
+Note: If you have a personal account type, then you need to go through Closed Testing before your app can hit Play Store.
+
 ## Other ways to share to testers
 
 <img width="1329" alt="" src="https://github.com/user-attachments/assets/ebf8876c-5d0c-4c2b-b128-430d030cc8ce" />
