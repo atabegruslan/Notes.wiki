@@ -560,6 +560,10 @@ Also, after your app is already in store, and then you want to update it with a 
 
 After that, you will have to fill the form, include your latest build, submit to review, just like before.
 
+Soon you will get an email from Apple notifying you that your update went thru. And you will see in your Apple Store:
+
+![](https://github.com/user-attachments/assets/1835cb88-ba27-49d3-97ec-46fd62a47dc1)
+
 ### Others
 
 - https://reactnative.dev/docs/activityindicator
