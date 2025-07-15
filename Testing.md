@@ -77,17 +77,15 @@ Ref:
 
 ## Google Play Beta
 
-- 12 Testers
-
 Firstly, add your external testers in Testing > {Type} Testing > Manage Your Testing Track > Testers tab > Email list
 
-<img width="938" height="714" alt="1" src="https://github.com/user-attachments/assets/0286766e-ffde-4f3f-8e8c-a6daf00cd82a" />
+![](https://github.com/user-attachments/assets/0286766e-ffde-4f3f-8e8c-a6daf00cd82a)
 
 Copy the "Join on the Web" link. It should be: `https://play.google.com/apps/testing/your.package.name`
 
 You should also have things set up like this:
 
-<img width="4105" height="1264" alt="Screenshot 2025-07-15 at 20 42 58-imageonline co-merged" src="https://github.com/user-attachments/assets/f2f2fcab-c22e-4a13-ac02-2a9e286aa5f4" />
+![](https://github.com/user-attachments/assets/f2f2fcab-c22e-4a13-ac02-2a9e286aa5f4)
 
 Also ensure testers' Android phone's Play Store app and Chrome are signed in with the same email address as the one added into testers email list.
 
@@ -95,15 +93,13 @@ Now paste the link into Android phone's Chrome, accept to be a tester, and the t
 
 Also note, make to have your country settings correct, on both Google Play Console and for Play Store's account:
 
-<img width="4087" height="1691" alt="2" src="https://github.com/user-attachments/assets/db8cbb9d-6059-4be2-9834-89aab627ceea" />
+![](https://github.com/user-attachments/assets/db8cbb9d-6059-4be2-9834-89aab627ceea)
 
 Other notes:
 
-<img width="902" height="742" alt="3" src="https://github.com/user-attachments/assets/e7e3a31d-ce88-40fb-bd24-22d845efbf0d" />
+![](https://github.com/user-attachments/assets/e7e3a31d-ce88-40fb-bd24-22d845efbf0d)
 
 ## Other ways to share to testers
-
-![](https://github.com/user-attachments/assets/3a752d03-5b15-4bf9-a38e-195299169cad)
 
 <img width="1329" alt="" src="https://github.com/user-attachments/assets/ebf8876c-5d0c-4c2b-b128-430d030cc8ce" />
 
