@@ -26,9 +26,11 @@ https://www.youtube.com/watch?v=ZUeLAMzi-oY
 
 **After you filled out all the questions and submitted your latest build for review. After a day or so, you can invite external testers**
 
+![](https://github.com/user-attachments/assets/6805a52e-5a96-485e-a409-c8359660da52)
+
 The shared link for external testers is here:
 
-![](https://github.com/user-attachments/assets/b8f487b9-3fde-4d4a-9a26-e5c36e39b2a3)
+![](https://github.com/user-attachments/assets/e14e037a-77fd-4c75-a50c-c0104ac5020f)
 
 You should regularly refresh that shared link. If a new build has been uploaded, a "Update" button will appear.
 
