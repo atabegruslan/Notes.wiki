@@ -118,6 +118,100 @@ Common pitfalls:
 - https://www.youtube.com/watch?v=QQYeipc_cik
 - https://www.youtube.com/watch?v=-yIsQPp31L0
 
+Beware of "race conditions" associated with `useEffect`
+
+Situation 1/ What if `fetchData1` and `fetchData2` finish with an unexpected order? That'll mess up the `sharedData`.  
+```js
+useEffect(() => {
+  fetchData1().then((data1) => {
+    setSharedData(data1);
+  });
+  fetchData2().then((data2) => {
+    setSharedData(data2);
+  });
+}, []);
+```
+
+Situation 2/ What if user types a new character every 1 second, but the `fetch` takes a longer and varied time to complete. It will not make the final value of `sharedData` correct.   
+```js
+useEffect(() => {
+	fetch(`https://whatever.com/${keyboardInput}`)
+		.then(response => response.json())
+		.then(data => {
+			setSharedData(data);
+		})
+		.catch(error => {
+			console.error({error});
+		});
+}, [keyboardInput]);
+```
+
+Situation 2 - Solution 1: Flags
+
+```js
+useEffect(() => {
+	let isMounted = true; 
+
+	if (isMounted) {
+		fetch(`https://whatever.com/${keyboardInput}`)
+			.then(response => response.json())
+			.then(data => {
+				setSharedData(data);
+			})
+			.catch(error => {
+				console.error({error});
+			});
+	}
+
+	return () => {
+		isMounted = false; 
+	};
+}, [keyboardInput]); 
+```
+So that only the last character input makes a difference.
+
+Situation 2 - Solution 2: `AbortController`
+
+This is how `AbortController` is generally used:
+```js
+const abortController = new AbortController();
+const signal = abortController.signal;
+
+fetch('https://whatever.com', {signal}) // Adding `signal` here will abort call when `abort()` is called
+	.then(response => response.json())
+	.then(data => {
+		// ... do stuff with data
+	})
+	.catch(error => {
+		console.error({error});
+	});
+
+setTimeout(() => {
+	aboutController.abort();
+}, 5000);
+```
+
+So applying `AbortController`, so that only the last character input makes a difference:
+```js
+const abortController = new AbortController();
+const signal = abortController.signal;
+
+useEffect(() => {
+	fetch(`https://whatever.com/${keyboardInput}`, { signal })
+		.then(response => response.json())
+		.then(data => {
+			setSharedData(data);
+		})
+		.catch(error => {
+			console.error({error});
+		});
+
+	return () => {
+		controller.abort();
+	};
+}, [keyboardInput]); 
+```
+
 Make it run only once (strict mode)
 
 - https://www.youtube.com/watch?v=81faZzp18NM
