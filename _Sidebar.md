@@ -47,6 +47,7 @@
   * [HTTP in Android](https://github.com/atabegruslan/Notes/wiki/Android_HTTP)
   * [App Links](https://github.com/atabegruslan/Notes/wiki/App-Links)
 * [React Native Expo](https://github.com/atabegruslan/Notes/wiki/React-Native-Expo)
+  * [Developing on Real Devices](https://github.com/atabegruslan/Notes/wiki/Developing-on-Real-Devices)
   * [Distribution & Testing](https://github.com/atabegruslan/Notes/wiki/Testing)
   * [Payments](https://github.com/atabegruslan/Notes/wiki/React-Native-Payments)
 # Security
