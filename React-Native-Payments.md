@@ -552,6 +552,10 @@ Other resources:
 - https://www.youtube.com/watch?v=xxFWDwIO0Ww
 - https://www.youtube.com/watch?v=lzQB0FFnxoQ
 
+- https://developer.apple.com/videos/play/wwdc2022/10040/
+- https://developer.apple.com/videos/play/wwdc2023/10141/
+- https://developer.apple.com/videos/play/wwdc2023/10143/
+
 ### Data to keep to confirm/refute disputes later
 
 **Android**
