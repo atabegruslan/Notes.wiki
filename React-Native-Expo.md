@@ -335,6 +335,11 @@ https://github.com/atabegruslan/Notes/wiki/React-Native-Payments
 
 https://gist.github.com/atabegruslan/0aa755192f7db9c940feee12187255ee
 
+## Background Tasks
+
+- https://expo.dev/blog/goodbye-background-fetch-hello-expo-background-task
+- https://docs.expo.dev/versions/latest/sdk/background-task
+
 ## Publish
 
 **EAS**
