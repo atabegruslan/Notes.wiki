@@ -195,6 +195,7 @@ Others:
 ## Toast messages
 
 - https://www.youtube.com/watch?v=SgoI-fRiFTM
+- Further customization: https://stackoverflow.com/a/70797747/21917494
 
 ## Audio
 
