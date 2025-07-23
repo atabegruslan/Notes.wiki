@@ -61,4 +61,22 @@ Then type `es` into terminal
 
 You will get a second QR code.
 
-Scan both QR codes. First QR code leads you to install. Second QR code is to do with Expo Server, permitting your Wift.
+Scan both QR codes. First QR code leads you to install. Second QR code is to do with Expo Server, permitting your Wifi
+
+---
+
+# To Read:
+
+- https://github.com/atabegruslan/Notes/wiki/React-Native-Expo#development-build
+- https://github.com/expo/expo/discussions/23358
+- https://docs.expo.dev/workflow/overview
+- https://www.youtube.com/watch?v=uQCE9zl3dXU
+- https://www.youtube.com/watch?v=D612BUtvvl8
+- https://expo.dev/orbit
+- iOS usb debug (?) https://discord.com/channels/452213930350084105/1121043483768127538/1392550461122281694
+  - https://discord.com/channels/452213930350084105/1121043483768127538/1392571982691827723 
+- wireless debug 
+- https://developer.apple.com/documentation/xcode/running-your-app-in-simulator-or-on-a-device#Connect-real-devices-to-your-Mac 
+- https://reactnative.dev/docs/running-on-device?os=macos
+- https://stackoverflow.com/questions/77830902/how-to-run-expo-project-on-an-iphone-that-i-connect-via-usb-c 
+- See error message on real devices: https://discord.com/channels/452213930350084105/1121043483768127538/1392769185456848938
