@@ -63,6 +63,8 @@ You will get a second QR code.
 
 Scan both QR codes. First QR code leads you to install. Second QR code is to do with Expo Server, permitting your Wifi
 
+https://discord.com/channels/452213930350084105/1118811974785040456/1397582575966359613
+
 ---
 
 # To Read:
