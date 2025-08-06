@@ -741,7 +741,7 @@ More documentations:
 
 ### Android
 
-To be completed
+![](https://github.com/user-attachments/assets/9c682a18-7985-4530-8f34-561a2a18f83d)
 
 ### iOS
 
