@@ -293,9 +293,7 @@ await requestSubscription({
 - Buying Android Subscription, getting `Error: Billing is unavailable. This may be a problem with your device, or the Play Store may be down.`: https://github.com/hyochan/react-native-iap/issues/1243#issuecomment-1709854926
 - Buying Android Subscription, getting Item Unavailable Error: https://github.com/hyochan/react-native-iap/issues/618#issuecomment-565736823
 
-IAP:  
-
-Todo: beyond here, I am not sure yet.    
+IAP (I am not 100% sure about this IAP part):  
 
 ```
 import { getProducts } from 'react-native-iap'; 
@@ -739,6 +737,16 @@ If you are using React Native Expo, and after you pressed the Play button in xCo
 More documentations:   
 - https://developer.apple.com/documentation/storekit/testing-an-auto-renewable-subscription
 
+## Testing - force fail (or whatever other) results
+
+### Android
+
+To be completed
+
+### iOS
+
+https://developer.apple.com/documentation/storekit/testing-failing-subscription-renewals-and-in-app-purchases
+
 ## Where money come from
 
 ### Android
@@ -769,6 +777,16 @@ Ensure your info is setup here:
 https://appstoreconnect.apple.com > "Agreements, Tax & Banking"   
 
 More info: https://developer.apple.com/help/app-store-connect/getting-paid/overview-of-receiving-payments   
+
+## Change display names
+
+## Google Play
+
+To edit your app's details (such as app's name, description, screenshots, and promo video) on the Main store listing page (Grow users > Store presence > Main store listing).
+
+## App Store Connect
+
+Todo
 
 ---
 
