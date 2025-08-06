@@ -39,6 +39,28 @@ Manually install ADB Driver:
 
 # iOS
 
+## Run on real device via USB connection
+
+Enable USB debug on iPhone. Easiest way is to use `iCareFone`
+
+![](https://github.com/user-attachments/assets/ae2f6a99-b84e-4fef-888f-e1420913d864)
+
+Physically connect iPhone to Mac laptop
+
+![](https://github.com/user-attachments/assets/43c4bec2-a63c-4071-b01b-3bb6953e4651)
+
+On iPhone, you'll also see this warning
+
+![](https://github.com/user-attachments/assets/cc64d869-f334-4e52-a88c-2ef76df87357)
+
+https://stackoverflow.com/a/72139989/21917494
+
+![](https://github.com/user-attachments/assets/b32dbf71-4359-4eba-b5fd-a100c9cab600)
+
+![](https://github.com/user-attachments/assets/866be622-bad6-4a8b-b5ee-d9c596f8d248)
+
+If you are using React Native ( and Expo ), then you need to run `npx expo run:ios` in the terminal too.
+
 ## Development Build - Internal Distribution Build
 
 `eas.json`
