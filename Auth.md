@@ -211,7 +211,34 @@ Best to put the JWT into an HTTP-only cookie or the Authorization header.
 - https://stackoverflow.com/questions/58341833/why-base64-is-used-in-jwts/58344036#58344036
 - Vulnerabilities: https://www.invicti.com/blog/web-security/json-web-token-jwt-attacks-vulnerabilities/
 - https://blog.logrocket.com/secure-rest-api-jwt-authentication/
-- https://www.moesif.com/blog/technical/restful-apis/Authorization-on-RESTful-APIs/
+- https://www.moesif.com/blog/technical/restful-apis/Authorization-on-RESTful-APIs
+
+Example of Azure's identity token
+
+![](https://github.com/user-attachments/assets/fc00bb03-bc05-4584-b0cf-8ddabaac58b1)
+
+https://learn.microsoft.com/en-us/entra/identity-platform/id-tokens#sample-v20-id-token
+
+Additional fields (unique to this IDP) are in there to identify the user.
+
+NB: `audience` is the ID of your app, typically given to you by your IDP. This differentiates JWTs issued for other apps from ones intended for you.
+
+So:
+
+When the server creates a JWT, it signs the data using some secret key.  
+when you give the JWT to a server, it can check if the signature matches the data inside.  
+To do that you need to pre-share the secret on both servers, but after doing so there is no need for further communication between servers for them to know, that the JWT was created by the other one.  
+
+The only thing the JWT makes sure of, is that the payload came from the known source. What it does with that data is dependent on what you need. In most cases you will send some name or id etc... and use it for verifying who you are, but it's not a necessity.  
+
+Because of that, you can send arbitrary JSON data and the receiving server will know, that the data is coming from the other server. So you can encode {"username": "admin"} and the server2 will know, that the server1 says you are admin. You can encode more info, like:
+{"username": "admin", "permissions": ["do-stuff", "delete-foo"]} or even {"fruit": "banana"}if you want.
+
+If the JWT was tampered with, the signature won't match and it must be considered invalid
+additionally, there is an issuer and audience field iirc in the header, if those don't match the expected parameters the token is invalid.
+one last thing, there is an issued and expiry date, if the current time doesn't fall within those bounds, the JWT is invalid.
+
+your server then validates the JWT using various fields and the signature.
 
 # API KEY
 
