@@ -196,6 +196,9 @@ Best to put the JWT into an HTTP-only cookie or the Authorization header.
 - Good detailed explaination:
 	- https://www.youtube.com/watch?v=7Q17ubqLfaM
 	- https://medium0.com/batc/jwt-for-dummies-ok-not-100-dummies-1f08d3279a0b
+- Structure: https://stackoverflow.com/a/77875947
+- Payload fields: https://en.wikipedia.org/wiki/JSON_Web_Token#Standard_fields
+- Scopes: https://curity.io/resources/learn/scopes-and-how-they-relate-to-claim
 - https://www.youtube.com/watch?v=UBUNrFtufWo
 - https://www.youtube.com/playlist?list=PLCakfctNSHkGQ6S557u-6sLEYsfWje47P
 - https://www.youtube.com/playlist?list=PLe30vg_FG4OQRZhQY57FCIyk1cPGDAc6k
